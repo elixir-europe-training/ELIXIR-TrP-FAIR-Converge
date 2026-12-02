@@ -242,9 +242,9 @@ prerequisites:
   - >-
     Previous experience/knowledge with interoperability tools like openEHR, HL7
     FHIR, OMOP CDM, SNOMED CT or LOINC is helpful but not essential
-doi: 10.5072/zenodo.627823
+doi: 10.5072/zenodo.653236
 zenodo_concept_doi: 10.5072/zenodo.627822
-zenodo_hash: 2fab730b72049e13
+zenodo_hash: f185391d068f25ae
 delivery_format: in_person
 levels:
   - intermediate
