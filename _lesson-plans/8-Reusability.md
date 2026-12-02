@@ -1,5 +1,5 @@
 ---
-number: 6.1
+number: 8.1
 title: Reusability
 status: in_progress
 layout: lesson-plan
