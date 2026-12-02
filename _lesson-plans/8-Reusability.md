@@ -1,12 +1,9 @@
-
 ---
 number: 6.1
 title: Reusability
 status: in_progress
 layout: lesson-plan
-permalink: "/plan/defining-research-software/"
-redirect_from:
-- "/units/fair-software/topics/1-Defining-research-software/"
+permalink: "/plan/reusability/"
 authors:
 - 0000-0001-9334-7190
 - 0000-0002-1322-1553
@@ -31,9 +28,6 @@ learning_outcomes:
 - title: Understand the challenges facing the development of research software in the current academic landscape.
 prerequisites:
 - Have basic knowledge of the FAIR Principles.
-doi: 10.5072/zenodo.627823
-zenodo_concept_doi: 10.5072/zenodo.627822
-zenodo_hash: 2fab730b72049e13
 ---
 ## Topic, definition and scope
 
