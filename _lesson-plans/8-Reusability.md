@@ -28,6 +28,9 @@ learning_outcomes:
 - title: Understand the challenges facing the development of research software in the current academic landscape.
 prerequisites:
 - Have basic knowledge of the FAIR Principles.
+doi: 10.5072/zenodo.653229
+zenodo_concept_doi: 10.5072/zenodo.653228
+zenodo_hash: 9694c7896d88ab87
 ---
 ## Topic, definition and scope
 
