@@ -241,5 +241,8 @@ sources:
       LOINC - LOINC is the international standard for identifying health
       observations, measurements, and documents.
     url: 'https://loinc.org/'
+doi: 10.5072/zenodo.654767
+zenodo_concept_doi: 10.5072/zenodo.654756
+zenodo_hash: 4fb700c4f63c9d5f
 ---
 
