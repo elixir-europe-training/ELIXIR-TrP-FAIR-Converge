@@ -215,5 +215,8 @@ delivery_format: in_person
 levels:
   - intermediate
   - expert
+doi: 10.5072/zenodo.654759
+zenodo_concept_doi: 10.5072/zenodo.654756
+zenodo_hash: 26ceea2dad5a9447
 ---
 
