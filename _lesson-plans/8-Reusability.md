@@ -1,5 +1,5 @@
 ---
-number: 6.1
+number: '6.1'
 title: >-
   Data Reusability and Interoperability in the Health-AI Data Alliance Limburg
   (HAIDAL): An IBD Use Case Study
@@ -242,9 +242,9 @@ prerequisites:
   - >-
     Previous experience/knowledge with interoperability tools like openEHR, HL7
     FHIR, OMOP CDM, SNOMED CT or LOINC is helpful but not essential
-doi: 10.5072/zenodo.654689
+doi: 10.5072/zenodo.654766
 zenodo_concept_doi: 10.5072/zenodo.627822
-zenodo_hash: f185391d068f25ae
+zenodo_hash: 1911c49ce6fddb80
 delivery_format: in_person
 levels:
   - intermediate
