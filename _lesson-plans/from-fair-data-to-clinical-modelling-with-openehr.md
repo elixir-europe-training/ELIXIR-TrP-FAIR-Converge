@@ -208,15 +208,38 @@ activities:
         - 4
         - 5
         - 6
-prerequisites: []
+prerequisites:
+  - >-
+    Basic idea of what a patient record or a form field is. No coding,    
+    modelling, or standards experience needed.
 terms4FAIRskills: []
 additionalResources: []
 delivery_format: in_person
 levels:
   - intermediate
   - expert
-doi: 10.5072/zenodo.654759
-zenodo_concept_doi: 10.5072/zenodo.654756
-zenodo_hash: 26ceea2dad5a9447
+sources:
+  - title: OpenEHR learning pages
+    url: 'https://openehr.org/the-ultimate-openehr-foundational-guide/'
+  - title: The European Interoperability Framework in detail
+    authors: Interoperable Europe Portal
+    url: >-
+      https://interoperable-europe.ec.europa.eu/collection/iopeu-monitoring/european-interoperability-framework-detail
+  - title: Clinical Knowledge Manager
+    url: 'https://ckm.openehr.org/ckm/'
+  - title: Archetype Designer
+    url: 'https://tools.openehr.org/designer/#/'
+  - title: Index - FHIR v5.0.0
+    url: 'https://www.hl7.org/fhir/'
+  - title: LOINC Codes - Logical Observation Identifiers Names and Codes
+    url: 'https://www.findacode.com/loinc/'
+  - title: SNOMED CT - Home
+    url: 'https://snomedbrowser.org/'
+  - title: ATCDDD - ATC/DDD Index
+    url: 'https://atcddd.fhi.no/atc_ddd_index/?code=N02BE01'
+  - title: >-
+      LOINC - LOINC is the international standard for identifying health
+      observations, measurements, and documents.
+    url: 'https://loinc.org/'
 ---
 
