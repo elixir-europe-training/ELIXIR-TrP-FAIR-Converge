@@ -335,8 +335,8 @@ take_home: >-
   FAIR is not a destination but a way of working. By embedding FAIR practices
   throughout the research lifecycle, researchers can meet requirements, improve
   data reuse, and maximize research impact.
-doi: 10.5072/zenodo.627860
+doi: 10.5072/zenodo.656311
 zenodo_concept_doi: 10.5072/zenodo.627812
-zenodo_hash: e6bafa631b92ab24
+zenodo_hash: 446190d5b033485f
 ---
 
