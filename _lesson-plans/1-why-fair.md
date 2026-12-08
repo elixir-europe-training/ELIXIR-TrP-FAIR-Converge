@@ -1,7 +1,7 @@
 ---
 number: 1.1
 title: Why FAIR?
-status: ready_for_review
+status: published
 layout: lesson-plan
 permalink: /plan/why-fair/
 redirect_from:
@@ -332,11 +332,17 @@ materials:
     whiteboard). For in-person delivery, this can easily be replaced with
     physical chart paper, sticky notes, and markers.
 take_home: >-
-  FAIR is not a destination but a way of working. By embedding FAIR practices
-  throughout the research lifecycle, researchers can meet requirements, improve
-  data reuse, and maximize research impact.
+  FAIR is not an end-of-project checklist item—it is a lifecycle strategy that
+  aligns research workflows with funder requirements, accelerates scientific
+  discovery, and maximizes long-term research impact.
+                             
 doi: 10.5072/zenodo.656311
 zenodo_concept_doi: 10.5072/zenodo.627812
 zenodo_hash: 446190d5b033485f
+levels:
+  - beginner
+  - intermediate
+  - expert
+delivery_format: hybrid
 ---
 
