@@ -336,9 +336,9 @@ take_home: >-
   aligns research workflows with funder requirements, accelerates scientific
   discovery, and maximizes long-term research impact.
                              
-doi: 10.5072/zenodo.656311
+doi: 10.5072/zenodo.656880
 zenodo_concept_doi: 10.5072/zenodo.627812
-zenodo_hash: 446190d5b033485f
+zenodo_hash: d0bf9469e153f0b1
 levels:
   - beginner
   - intermediate
