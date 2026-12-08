@@ -331,9 +331,9 @@ take_home: >-
   A Data Management Plan is not an administrative burden—it is a living roadmap.
   Anticipating legal, ethical, and technical challenges early turns compliance
   into a smooth, proactive research strategy.
-doi: 10.5072/zenodo.627872
+doi: 10.5072/zenodo.657132
 zenodo_concept_doi: 10.5072/zenodo.627820
-zenodo_hash: ee33d92c3b0b5131
+zenodo_hash: 7ffa834804cfe753
 delivery_format: hybrid
 levels:
   - beginner
