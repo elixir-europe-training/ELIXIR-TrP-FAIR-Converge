@@ -280,9 +280,9 @@ take_home: >-
   Standardized FAIR policies transform data management from an administrative
   burden into a strategic asset—enabling researchers to build practical,
   compliant Open Science Plans grounded in real-world institutional practice.
-doi: 10.5072/zenodo.627870
+doi: 10.5072/zenodo.657103
 zenodo_concept_doi: 10.5072/zenodo.627818
-zenodo_hash: 745d91f327f9c49e
+zenodo_hash: da20e7b0d232b7ca
 tasks:
   - title: Lecture - Introduction to Research Data Policies
     description: >-
