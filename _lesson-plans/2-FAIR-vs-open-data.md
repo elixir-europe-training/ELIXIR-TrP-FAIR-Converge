@@ -367,9 +367,9 @@ take_home: >-
   Open Science dictates who can access research, while FAIR dictates how
   effectively data can be discovered and reused by both humans and machines. As
   close as possible and close as neccesary.
-doi: 10.5072/zenodo.627862
+doi: 10.5072/zenodo.657044
 zenodo_concept_doi: 10.5072/zenodo.627814
-zenodo_hash: ddce2a43b26a9c1a
+zenodo_hash: 1af59fe61a78ceea
 tasks:
   - title: Practical Framework Discussion
     description: >-
