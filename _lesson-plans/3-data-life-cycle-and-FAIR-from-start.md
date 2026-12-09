@@ -205,14 +205,10 @@ materials:
     **For the Trainer:**- *Virtual Delivery:* Access to a digital collaboration platform (e.g., Miro or an equivalent online whiteboard).
 
     * *In-Person Delivery:* A physical whiteboard or chart paper, sticky notes, and markers.
-
-    ***
-
-    ##
-
-    ***
+ 
+  
 take_home: You can relate different elements in a research project in general to different phases of the data life cycle. At each step, different methods, tools, or infrastructures are required to make your data FAIR. Planning for this in advance is extremely beneficial for your projects, not only to produce FAIR data by design but also in terms of organisation and budgeting. This information should be recorded in a data management plan (DMP) at an early stage.
-doi: 10.5072/zenodo.627866
+doi: 10.5072/zenodo.657049
 zenodo_concept_doi: 10.5072/zenodo.627816
-zenodo_hash: f5559881a78a97d2
+zenodo_hash: 889f1675ec7b2fed
 ---

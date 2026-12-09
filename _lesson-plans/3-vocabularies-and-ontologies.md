@@ -9,14 +9,14 @@ redirect_from:
 authors:
 - 0000-0003-4942-2725
 - 0000-0003-0771-3516
-- '0009-0002-3089-9558'
+- 0009-0002-3089-9558
 - 0000-0002-3414-4972
 - 0000-0003-0947-941X
 reviewers: 
 fair_elements:
-- I
 - F
 - A
+- I
 - R
 audience:
 - Data stewards
@@ -83,13 +83,13 @@ terms4FAIRskills:
     label: reuse of digital assets
 activities:
   before:
-  - description: "<sup>Have participants read the FAIR Cookbook’s </sup>[<sup>Introducing the FAIR Principles</sup>](https://faircookbook.elixir-europe.org/content/recipes/introduction/brief-FAIR-principles.html)<sup> to get an idea of what the FAIR principles entail.</sup>"
+  - description: "Have participants read the FAIR Cookbook’s [Introducingcookbook.elixir-europe.org/content/recipes/introduction/brief-FAIR-principles.html to get an idea of what the FAIR principles entail."
     duration_min: 20
     type: Individual exercise
     level: beginner
     learning_outcomes:
     - 1
-  - description: "<sup>There should also be an activity to ensure learners are familiar with metadata, since it is not addressed in this lesson plan.</sup>"
+  - description: "There should also be an activity to ensure learners are familiar with metadata, since it is not addressed in this lesson plan."
     duration_min: 20
     type: Individual exercise
     level: beginner
@@ -97,60 +97,42 @@ activities:
     - 1
   during:
   - title: Introductory presentation
-    description: |-
-      </sup>
-
-      <sup>Present what ontologies and vocabularies are, how they differ, and why they matter for structuring and enriching metadata. Show how semantic heterogeneity arises and demonstrate how vocabularies and ontologies address it.</sup>
+    description: Present what ontologies and vocabularies are, how they differ, and why they matter for structuring and enriching metadata. Show how semantic heterogeneity arises and demonstrate how vocabularies and ontologies address it.
     duration_min: 15
     type: Lecture
     level: beginner
     learning_outcomes:
     - 1
   - title: Demo of ontology search
-    description: |-
-      </sup>
-
-      <sup>Demonstrate how to look up ontology terms using an ontology lookup platform (e.g., OLS, BioPortal), showing preferred labels, URIs, and ontology sources.</sup>
+    description: Demonstrate how to look up ontology terms using an ontology lookup platform (e.g., OLS, BioPortal), showing preferred labels, URIs, and ontology sources.</sup>
     duration_min: 15
     type: Demo
     level: intermediate
     learning_outcomes:
     - 4
   - title: Look up relevant ontologies
-    description: |-
-      </sup>
-
-      <sup>In pairs or trios, have participants search for relevant ontology terms for their extracted concepts across multiple ontology platforms and compare the results.</sup>
+    description: In pairs or trios, have participants search for relevant ontology terms for their extracted concepts across multiple ontology platforms and compare the results.
     duration_min: 30
     type: 'Group exercise '
     level: intermediate
     learning_outcomes:
     - 4
   - title: Build vocabulary
-    description: |-
-      </sup>
-
-      <sup>Using selected concepts, groups identify essential terms in their domain, resolve duplicates, clarify definitions, and group terms into a structured vocabulary.</sup>
+    description: Using selected concepts, groups identify essential terms in their domain, resolve duplicates, clarify definitions, and group terms into a structured vocabulary.
     duration_min: 30
     type: 'Group exercise '
     level: intermediate
     learning_outcomes:
     - 3
   - title: Link the vocabulary to existing standards
-    description: |-
-      </sup>
-
-      <sup>Ask participants to link their vocabulary terms to existing ontology concepts using URIs or identifiers where available.</sup>
+    description: Ask participants to link their vocabulary terms to existing ontology concepts using URIs or identifiers where available.
     duration_min: 60
     type: 'Group exercise '
     level: expert
     learning_outcomes:
     - 4
   - title: Harmonize terminologies
-    description: |-
-      </sup>
-
-      <sup>Provide small datasets with different terminologies and have groups harmonise them by mapping terms to shared ontology identifiers.</sup>
+    description: Provide small datasets with different terminologies and have groups harmonise them by mapping terms to shared ontology identifiers.
     duration_min: 30
     type: 'Group exercise '
     level: expert
@@ -158,27 +140,21 @@ activities:
     - 4
   after:
   - title: Reflection on applying ontologies in practice
-    description: |-
-       </sup>
-
-      <sup>Invite participants to reflect on how ontology use could influence their own research workflows or metadata practices.</sup>
+    description: Invite participants to reflect on how ontology use could influence their own research workflows or metadata practices.
     duration_min: 15
     type: Group discussion
     level: expert
     learning_outcomes:
     - 5
   - title: Closure and Q\&A
-    description: "</sup>"
+    description:
     duration_min: 10
     type: Discussion
     level: beginner
     learning_outcomes:
     - 5
   - title: Reflection on ontology challenges
-    description: |-
-      </sup>
-
-      <sup>Facilitate a discussion about challenges in selecting ontology terms, semantic ambiguity, and gaps in existing vocabularies.</sup>
+    description: Facilitate a discussion about challenges in selecting ontology terms, semantic ambiguity, and gaps in existing vocabularies.
     duration_min: 15
     type: Group discussion
     level: expert
@@ -203,9 +179,9 @@ prerequisites:
 - Awareness that different datasets may use different terminologies to describe similar concepts (semantic heterogeneity).
 description: This lesson plan will help to better understand what ontologies and vocabularies are, how they relate to the FAIR principles, and why they are important for research. At the end of this lesson, participants will be able to define and distinguish ontologies and vocabularies, understand how they are used in repositories, explain their role in metadata organisation, use ontology lookup services, and evaluate the process of creating an ontology or vocabulary.
 summary: This lesson plan will help to better understand what ontologies and vocabularies are, how they relate to the FAIR principles, and why they are important for research. At the end of this lesson, participants will be able to define and distinguish ontologies and vocabularies, understand how they are used in repositories, explain their role in metadata organisation, use ontology lookup services, and evaluate the process of creating an ontology or vocabulary.
-doi: 10.5072/zenodo.627868
+doi: 10.5072/zenodo.657005
 zenodo_concept_doi: 10.5072/zenodo.627844
-zenodo_hash: 664786fd37c9bac7
+zenodo_hash: 3e8af335d6f7e3ab
 ---
 ***
 
@@ -215,7 +191,7 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 ## References
 
-* [>800 terminologies](https://fairsharing.org/search?fairsharingRegistry=Standard\&recordType=terminology_artefact\&page=1) listed within FAIRsharing.
+* [> 800 terminologies](https://fairsharing.org/search?fairsharingRegistry=Standard\&recordType=terminology_artefact\&page=1) listed within FAIRsharing.
 * FAIRsharing’s educational factsheet on standards, including terminologies
 * [https://faircookbook.elixir-europe.org/content/recipes/interoperability/introduction-terminologies-ontologies.html](https://faircookbook.elixir-europe.org/content/recipes/interoperability/introduction-terminologies-ontologies.html)
 * [https://faircookbook.elixir-europe.org/content/recipes/interoperability/selecting-ontologies.html](https://faircookbook.elixir-europe.org/content/recipes/interoperability/selecting-ontologies.html)
