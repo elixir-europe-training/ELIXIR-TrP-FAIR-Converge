@@ -14,9 +14,9 @@ authors:
   - 0000-0003-0947-941X
 reviewers: null
 fair_elements:
+  - I
   - F
   - A
-  - I
   - R
 audience:
   - Data stewards
@@ -28,26 +28,16 @@ learning_outcomes:
   - title: >-
       Understand what ontologies and vocabularies are, explain the difference
       between the two and describe their purpose
-    levels:
-      - beginner
   - title: >-
       Understand how ontologies help to organise metadata and what part they
       play in making metadata schemas more meaningful
-    levels:
-      - beginner
   - title: Understand/analyse the use of ontologies in a repository
-    levels:
-      - intermediate
   - title: >-
       Understand the use of/apply ontology lookup services to find relevant
       ontologies and vocabularies
-    levels:
-      - intermediate
   - title: >-
       Understand/analyse/evaluate the steps, challenges and solutions involved
       in creating an ontology or vocabulary
-    levels:
-      - expert
 terms4FAIRskills:
   - subject:
       - uri: 'http://purl.obolibrary.org/obo/T4FS_0000178'
@@ -104,17 +94,18 @@ terms4FAIRskills:
 activities:
   before:
     - description: >-
-        Have participants read the FAIR Cookbook’s
-        [Introducingcookbook.elixir-europe.org/content/recipes/introduction/brief-FAIR-principles.html
-        to get an idea of what the FAIR principles entail.
+        <sup>Have participants read the FAIR Cookbook’s </sup>[<sup>Introducing
+        the FAIR
+        Principles</sup>](https://faircookbook.elixir-europe.org/content/recipes/introduction/brief-FAIR-principles.html)<sup>
+        to get an idea of what the FAIR principles entail.</sup>
       duration_min: 20
       type: Individual exercise
       level: beginner
       learning_outcomes:
         - 1
     - description: >-
-        There should also be an activity to ensure learners are familiar with
-        metadata, since it is not addressed in this lesson plan.
+        <sup>There should also be an activity to ensure learners are familiar
+        with metadata, since it is not addressed in this lesson plan.</sup>
       duration_min: 20
       type: Individual exercise
       level: beginner
@@ -122,7 +113,14 @@ activities:
         - 1
   during:
     - title: Introductory presentation
-      description: "Present what ontologies and vocabularies are, how they differ, and why they matter for structuring and enriching metadata. Show how semantic heterogeneity arises and demonstrate how vocabularies and ontologies address it.\n\n\n\n### <sup>Introductory presentation</sup>\n\n<sup>Provide a clear overview of what ontologies and vocabularies are, how they differ, and why they matter for structuring and enriching metadata, using examples tailored to the audience’s domain (e.g., biology, social sciences, cultural heritage). Explain how ontologies support consistency, interoperability, and meaningful metadata. The lecture should explain semantic heterogeneity and show examples of how vocabularies and ontologies solve it.</sup>\n\n#### <sup>Information to include in the presentation:</sup>\n\n<sup>**1. Why metadata needs semantic structure - short explanation of why metadata alone is not enough**</sup>\n\n* <sup>Metadata can be ambiguous without standardised terms (e.g., “mouse” the animal vs. “mouse” the device).</sup>\n* <sup>Different disciplines may use different labels for the same concept (semantic heterogeneity)</sup>\n* <sup>Machines cannot make assumptions - semantic structure makes data understandable, linkable, and interoperable.</sup>\n* <sup>Controlled vocabularies and ontologies enable FAIR-aligned metadata (Interoperable & Reusable)</sup>\n* <sup>Additional resources: </sup>[<sup>FAIR Principles</sup>](https://www.go-fair.org/fair-principles/)\n\n<sup>**2. Semantic heterogeneity**</sup>\n\n* <sup>Different, independently developed, or used data systems represent the same real-world concept with different meanings, interpretations, or terminology.\_</sup>\n* <sup>Ontologies help solve the problem by (i) defining the relations in terms such as is-a, part-of, causes, measured-by, (ii) enabling semantic search (e.g. find all participants that are born in the Netherlands), (iii) supporting data integration across disciplines and repositories, (iv) allowing machines to infer new knowledge through automated reasoning</sup>\n* <sup>Possible examples: Synonyms: “physician” vs. “doctor”, Different levels of detail: “disease” vs. “infectious disease”, Domain-specific variation: “culture” (biology) vs. “culture” (anthropology), Different coding systems: ICD-11 vs. SNOMED CT</sup>\n\n<sup>**3. From vocabulary to ontology - increasing structure increases machine interpretability of data**</sup>\n\n* <sup>Figure 1 – From Vocabulary to Ontology</sup> <sup>Diagram illustrating Flat list → Hierarchical taxonomy → Ontology with relationships</sup> <sup>**Key Concepts:**</sup> <sup>A controlled vocabulary is a predetermined list of terms used consistently to describe data elements.</sup> <sup>A taxonomy organises terms hierarchically (e.g., broader and narrower concepts), supporting classification and navigation.</sup> <sup>An ontology formally describes concepts and their interrelationships. Ontologies facilitate machine-readable representations of knowledge and support automated reasoning, semantic querying, and data integration.</sup> <sup>Together, these tools tackle semantic heterogeneity, the issue where different systems or communities use different terms to describe similar concepts.</sup>\n* <sup>Figure 2 – Semantic Interoperability Challenge</sup> <sup>Illustration showing:\_ Dataset A (uses free text),\_ Dataset B (uses standard codes),\_ Mapping layer using ontology</sup>\n* <sup>Additional resources: </sup>[<sup>Ontology pipeline</sup>](https://www.linkedin.com/posts/alindnbrg_semanticweb-knowledgemanagement-ontology-activity-7379245164260917248-Uzfu)\n\n<sup>**4. How to find and explore vocabularies/ontologies - prepare the learners for the practical activities**</sup>\n\n* <sup>There are look-up tools, e.g. BioPortal, Ontology Lookup Service, FAIRSharing, Linked Open Vocabularies, OBO Foundry, Wikidata</sup>\n* <sup>Good vocabulary or ontology follows best practices</sup>\n\n<sup>**Additional resources:** </sup>[<sup>W3C Best practices for publishing vocabularies</sup>](https://www.w3.org/TR/dwbp/)<sup>, </sup>[<sup>OBO Best practices</sup>](https://obofoundry.org/principles/fp-000-summary.html)\n\n# <sup>Workshop: Searching for Ontology Terms Using the BioPortal API</sup>\n\n## <sup>Implementation Routes</sup>\n\n<sup>The workshop can be adapted to different audience levels. The following three routes vary in depth, technical complexity, and learning focus. Educators may select the route that best matches the participants’ experience level and available time.</sup>\n\n## <sup>Route 1 – Beginner</sup>\n\n<sup>**Target audience:** Early career researchers, PhD students, research support staff</sup>\n\n<sup>**Focus:** Understanding how ontologies can be accessed programmatically and why persistent identifiers are important for semantic interoperability.</sup>\n\n<sup>**Outcome emphasis:** Primarily Understanding ★, light Application ★★</sup>\n\n<sup>**Suggested duration:** 60–90 minutes</sup>\n\n### <sup>Structure</sup>\n\n#### <sup>Concept introduction (15 min, lecture)</sup>\n\n<sup>Ontology lookup services allow researchers to find standardised concepts and identifiers that describe data consistently across systems.</sup>\n\n<sup>Instead of manually browsing ontology portals, these services can also be accessed programmatically using an API (Application Programming Interface).</sup>\n\n<sup>An API enables software systems to communicate with each other in a structured way. The BioPortal API allows users to send search queries and retrieve ontology concepts, their definitions, and their persistent identifiers.</sup>\n\n#### <sup>A typical API request includes three components:</sup>\n\n<sup>**Request URI**</sup>\n\n<sup>Example search query: </sup>[<sup>http://data.bioontology.org/search?q\\=diabetes</sup>](http://data.bioontology.org/search?q=diabetes)\n\n<sup>The parameter q\\=diabetes instructs the API to search for ontology concepts related to the term diabetes.</sup>"
+      description: >-
+        </sup>
+
+
+        <sup>Present what ontologies and vocabularies are, how they differ, and
+        why they matter for structuring and enriching metadata. Show how
+        semantic heterogeneity arises and demonstrate how vocabularies and
+        ontologies address it.</sup>
       duration_min: 15
       type: Lecture
       level: beginner
@@ -130,7 +128,10 @@ activities:
         - 1
     - title: Demo of ontology search
       description: >-
-        Demonstrate how to look up ontology terms using an ontology lookup
+        </sup>
+
+
+        <sup>Demonstrate how to look up ontology terms using an ontology lookup
         platform (e.g., OLS, BioPortal), showing preferred labels, URIs, and
         ontology sources.</sup>
       duration_min: 15
@@ -140,9 +141,12 @@ activities:
         - 4
     - title: Look up relevant ontologies
       description: >-
-        In pairs or trios, have participants search for relevant ontology terms
-        for their extracted concepts across multiple ontology platforms and
-        compare the results.
+        </sup>
+
+
+        <sup>In pairs or trios, have participants search for relevant ontology
+        terms for their extracted concepts across multiple ontology platforms
+        and compare the results.</sup>
       duration_min: 30
       type: 'Group exercise '
       level: intermediate
@@ -150,9 +154,12 @@ activities:
         - 4
     - title: Build vocabulary
       description: >-
-        Using selected concepts, groups identify essential terms in their
+        </sup>
+
+
+        <sup>Using selected concepts, groups identify essential terms in their
         domain, resolve duplicates, clarify definitions, and group terms into a
-        structured vocabulary.
+        structured vocabulary.</sup>
       duration_min: 30
       type: 'Group exercise '
       level: intermediate
@@ -160,8 +167,11 @@ activities:
         - 3
     - title: Link the vocabulary to existing standards
       description: >-
-        Ask participants to link their vocabulary terms to existing ontology
-        concepts using URIs or identifiers where available.
+        </sup>
+
+
+        <sup>Ask participants to link their vocabulary terms to existing
+        ontology concepts using URIs or identifiers where available.</sup>
       duration_min: 60
       type: 'Group exercise '
       level: expert
@@ -169,8 +179,11 @@ activities:
         - 4
     - title: Harmonize terminologies
       description: >-
-        Provide small datasets with different terminologies and have groups
-        harmonise them by mapping terms to shared ontology identifiers.
+        </sup>
+
+
+        <sup>Provide small datasets with different terminologies and have groups
+        harmonise them by mapping terms to shared ontology identifiers.</sup>
       duration_min: 30
       type: 'Group exercise '
       level: expert
@@ -178,16 +191,14 @@ activities:
         - 4
   after:
     - title: Reflection on applying ontologies in practice
-      description: >-
-        Invite participants to reflect on how ontology use could influence their
-        own research workflows or metadata practices.
+      description: "\_</sup>\n\n<sup>Invite participants to reflect on how ontology use could influence their own research workflows or metadata practices.</sup>"
       duration_min: 15
       type: Group discussion
       level: expert
       learning_outcomes:
         - 5
     - title: Closure and Q\&A
-      description: null
+      description: </sup>
       duration_min: 10
       type: Discussion
       level: beginner
@@ -195,8 +206,11 @@ activities:
         - 5
     - title: Reflection on ontology challenges
       description: >-
-        Facilitate a discussion about challenges in selecting ontology terms,
-        semantic ambiguity, and gaps in existing vocabularies.
+        </sup>
+
+
+        <sup>Facilitate a discussion about challenges in selecting ontology
+        terms, semantic ambiguity, and gaps in existing vocabularies.</sup>
       duration_min: 15
       type: Group discussion
       level: expert
@@ -241,7 +255,7 @@ summary: >-
   used in repositories, explain their role in metadata organisation, use
   ontology lookup services, and evaluate the process of creating an ontology or
   vocabulary.
-doi: 10.5072/zenodo.657005
+doi: 10.5072/zenodo.627845
 zenodo_concept_doi: 10.5072/zenodo.627844
 zenodo_hash: 3e8af335d6f7e3ab
 ---

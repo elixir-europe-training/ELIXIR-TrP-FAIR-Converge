@@ -27,26 +27,31 @@ audience:
   - Data Stewards
   - Data Manager/Data Champion
 learning_outcomes:
-  - title: Understand the purpose of a Data Management Plan and what it entails.
+  - title: >-
+      The participants will understand the purpose of a Data Management Plan and
+      what it entails.
     levels:
       - beginner
-  - title: Understand the core requirements of a DMP
+  - title: The participants will understand the core requirements of a DMP
     levels:
       - beginner
   - title: >-
-      Understand common mistakes in drafting a DMP and common tricky questions
-      and how they could be addressed (e.g. Legal Ethical considerations)
-    levels:
-      - beginner
-  - title: Recognize different templates and will get started in working on a DMP
-    levels:
-      - beginner
-  - title: Know where to find DMP support and Guidance
+      The participants will understand common mistakes in drafting a DMP and
+      common tricky questions and how they could be addressed (e.g. Legal
+      Ethical considerations)
     levels:
       - beginner
   - title: >-
-      Be able to explain to another peer/researcher what a DMP is and how to
-      tackle it
+      The participants will learn how to recognize different templates and will
+      get started in working on a DMP
+    levels:
+      - beginner
+  - title: The participants will be aware of where to find DMP support and Guidance
+    levels:
+      - beginner
+  - title: >-
+      The participants will be able to explain to another peer/researcher what a
+      DMP is and how to tackle it
     levels:
       - beginner
 terms4FAIRskills:
@@ -136,7 +141,7 @@ additionalResources:
     authors: European Commission
 activities:
   before:
-    - title: Learning Objectives
+    - title: Reading
       description: >-
         Familiarize participants with the structural components of a standard
         Data Management Plan (DMP) and prompt initial questions.
@@ -150,6 +155,22 @@ activities:
           * *Trainer Note: Use your own institutional template (e.g., Maastricht University's FHML template) or download a standard funder template from a national funder like NWO or an international funder like Horizon Europe.*
       duration_min: 20
       type: Reading/Independent Learning
+      level: beginner
+      learning_outcomes:
+        - 1
+    - title: DMP lecture
+      description: >-
+        For this part you can use the available lecture in this Zenodo
+        record:&#x20;
+
+
+
+
+        Vivas-Romero, M., & Palmen, O. (2026, May 22). DMP Training Session
+        MUMC+ FHML. Zenodo.
+        [https://doi.org/10.5281/zenodo.20344397](https://doi.org/10.5281/zenodo.20344397)
+      duration_min: 20
+      type: Lecture
       level: beginner
       learning_outcomes:
         - 1
@@ -199,7 +220,7 @@ activities:
     - title: Filling out a DMP
       description: >-
         **Learning Objective:** Have participants fill out a DMP complete and it
-        learn how to do it efficiently.
+        learn how to do it efficiently.&#x20;
 
 
         **Materials:**
@@ -210,7 +231,8 @@ activities:
         * Participants’ own project proposals or grant applications.
 
         * Access to the institutional DMP template (via the digital tool or an
-        active worksheet). Or in access to another DMP template of their choice.
+        active worksheet). Or in access to another DMP template of their
+        choice.&#x20;
 
 
         **The exercise:**
@@ -327,11 +349,12 @@ materials:
     **For the participants:** Instruct participants to bring their project
     proposals and other documents that will be helpful to fill out their DMPs.
     They also have to ideally bring a computer to fill out the form.&#x20;
+  participants: 'Computer and internet access '
 take_home: >-
   A Data Management Plan is not an administrative burden—it is a living roadmap.
   Anticipating legal, ethical, and technical challenges early turns compliance
   into a smooth, proactive research strategy.
-doi: 10.5072/zenodo.657132
+doi: 10.5072/zenodo.627821
 zenodo_concept_doi: 10.5072/zenodo.627820
 zenodo_hash: 7ffa834804cfe753
 delivery_format: hybrid
