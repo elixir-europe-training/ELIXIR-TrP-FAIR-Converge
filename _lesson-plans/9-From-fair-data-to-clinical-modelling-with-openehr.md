@@ -1,7 +1,7 @@
 ---
 number: ''
 title: From FAIR Data to Clinical Modelling with openEHR
-status: draft
+status: ready_for_review
 layout: lesson-plan
 authors:
   - 0009-0006-7885-1114
@@ -206,7 +206,7 @@ zenodo_concept_doi: 10.5072/zenodo.654774
 zenodo_hash: 3c2c0e32d2b76687
 materials:
   participants: 'A computer with internet access '
-take_home: >+
+take_home: >
   Reusable archetypes are the shared building blocks of clinical meaning;
   templates turn them into the specific forms your clinic needs—ensuring health
   data stays interpretable across systems and time.
