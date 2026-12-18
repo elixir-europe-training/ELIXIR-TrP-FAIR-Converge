@@ -245,15 +245,9 @@ sources:
       LOINC - LOINC is the international standard for identifying health
       observations, measurements, and documents.
     url: 'https://loinc.org/'
-doi: 10.5072/zenodo.666361
+doi: 10.5072/zenodo.656140
 zenodo_concept_doi: 10.5072/zenodo.654774
-zenodo_hash: 3c2c0e32d2b76687
-materials:
-  participants: 'A computer with internet access '
-take_home: >
-  Optional. Build a second template for a different clinic, for example, weight
-  and blood glucose for a diabetes check-up, and write three sentences on what
-  was kept and why. Present it as a stretch task, not a requirement.
+zenodo_hash: bc1eb944a3b394c2
 ---
 ### **Lecture Content**&#x20;
 
