@@ -22,13 +22,19 @@ audience:
   - ELSI for consultancy on DAP and ICF rules
 learning_outcomes:
   - title: Identify when and how to properly credit an original data owner.
+    levels:
+      - beginner
   - title: >-
       Determine whether a dataset permits modification and redistribution based
       on its license.
+    levels:
+      - intermediate
   - title: >-
       Explain the difference between permissive (e.g., MIT, CC BY) and
       "ShareAlike" (e.g., CC BY-SA, GPL) licenses when creating derivative
       datasets.
+    levels:
+      - expert
 additionalResources:
   - title: '3. Data Licenses '
     url: >-
