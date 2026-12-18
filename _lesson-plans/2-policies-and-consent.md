@@ -45,7 +45,7 @@ additionalResources:
     authors: 'Ball, A.'
 activities:
   before:
-    - title: Attribution
+    - title: Reading
       description: >-
         **Have participants read the following:**&#x20;
 
@@ -57,11 +57,7 @@ activities:
         [https://faircookbook.elixir-europe.org/content/recipes/reusability/ATI\_licensing\_data.html](https://faircookbook.elixir-europe.org/content/recipes/reusability/ATI_licensing_data.html)
 
 
-
-
         **After the reading participants should know the following:**&#x20;
-
-
 
 
         How to properly credit the original data owner.
@@ -413,7 +409,12 @@ sources:
     doi: 10.5281/zenodo.3233986
 materials:
   text: ''
-take_home: "##"
+  participants: Computer and internet access
+take_home: >-
+  Publicly accessible does not mean legally reusable. Without an explicit
+  license, your data defaults to All Rights Reserved—choose CC0 for raw data and
+  metadata, or CC BY 4.0 for curated datasets, to remove legal barriers and
+  enable frictionless reuse.
 doi: 10.5072/zenodo.656138
 zenodo_concept_doi: 10.5072/zenodo.627810
 zenodo_hash: c1d9dada81e13179
