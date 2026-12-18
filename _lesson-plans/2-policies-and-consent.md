@@ -413,11 +413,8 @@ sources:
     doi: 10.5281/zenodo.3233986
 materials:
   text: ''
-  participants: 'Computer and internet access '
-take_home: >-
-  Don't let your open data stay legally locked—an explicit open license (like
-  CC0 or CC BY 4.0) is what turns shared data into truly reusable data.
-doi: 10.5072/zenodo.627811
+take_home: "##"
+doi: 10.5072/zenodo.656138
 zenodo_concept_doi: 10.5072/zenodo.627810
 zenodo_hash: c1d9dada81e13179
 tasks:
