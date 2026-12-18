@@ -1,11 +1,11 @@
 ---
 number: 4.3
 title: Data vocabularies and ontologies
-status: in_progress
+status: ready_for_review
 layout: lesson-plan
-permalink: "/plan/vocabularies-and-ontologies/"
+permalink: /plan/vocabularies-and-ontologies/
 redirect_from:
-- "/units/interoperable-data/topics/3-vocabularies-and-ontologies/"
+  - /units/interoperable-data/topics/3-vocabularies-and-ontologies/
 authors:
 - 0000-0003-4942-2725
 - 0000-0003-0771-3516
@@ -19,68 +19,88 @@ fair_elements:
 - I
 - R
 audience:
-- Data stewards
-- General researchers or/and researchers are involved in designing semantic data models
-- Software engineers working on e.g. data portals or workflows
+  - Data stewards
+  - >-
+    General researchers or/and researchers are involved in designing semantic
+    data models
+  - Software engineers working on e.g. data portals or workflows
 learning_outcomes:
-- title: Understand what ontologies and vocabularies are, explain the difference between the two and describe their purpose
-- title: Understand how ontologies help to organise metadata and what part they play in making metadata schemas more meaningful
-- title: Understand/analyse the use of ontologies in a repository
-- title: Understand the use of/apply ontology lookup services to find relevant ontologies and vocabularies
-- title: Understand/analyse/evaluate the steps, challenges and solutions involved in creating an ontology or vocabulary
+  - title: >-
+      Understand what ontologies and vocabularies are, explain the difference
+      between the two and describe their purpose
+    levels:
+      - beginner
+  - title: >-
+      Understand how ontologies help to organise metadata and what part they
+      play in making metadata schemas more meaningful
+    levels:
+      - beginner
+  - title: Understand/analyse the use of ontologies in a repository
+    levels:
+      - intermediate
+  - title: >-
+      Understand the use of/apply ontology lookup services to find relevant
+      ontologies and vocabularies
+    levels:
+      - intermediate
+  - title: >-
+      Understand/analyse/evaluate the steps, challenges and solutions involved
+      in creating an ontology or vocabulary
+    levels:
+      - expert
 terms4FAIRskills:
-- subject:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000178
-    label: Data steward
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000202
-    label: data librarian
-  - uri: http://purl.obolibrary.org/obo/TF4S_0000569
-    label: software engineer
-  - uri: http://purl.obolibrary.org/obo/TF4S_0000568
-    label: terminology manager
-  - uri: http://purl.obolibrary.org/obo/TF4S_0000567
-    label: ontologist
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000220)
-    label: researcher
-  predicate:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000558
-    label: wants competency in
-  object:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000294
-    label: choosing the appropriate terminology for your data
-- subject:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000095
-    label: Online documentation
-  predicate:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000554
-    label: confers competency about
-  object:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000294
-    label: choosing the appropriate terminology for your data
-- subject:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000095
-    label: Online documentation
-  predicate:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000555
-    label: confers knowledge about
-  object:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000188
-    label: semantic interoperability
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000335
-    label: controlled vocabulary
-- subject:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000095
-    label: Online documentation
-  predicate:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000560
-    label: supports implementation of
-  object:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000248
-    label: findability of digital assets
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000014
-    label: interoperability of digital assets
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000170
-    label: reuse of digital assets
+  - subject:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000178'
+        label: Data steward
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000202'
+        label: data librarian
+      - uri: 'http://purl.obolibrary.org/obo/TF4S_0000569'
+        label: software engineer
+      - uri: 'http://purl.obolibrary.org/obo/TF4S_0000568'
+        label: terminology manager
+      - uri: 'http://purl.obolibrary.org/obo/TF4S_0000567'
+        label: ontologist
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000220)'
+        label: researcher
+    predicate:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000558'
+        label: wants competency in
+    object:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000294'
+        label: choosing the appropriate terminology for your data
+  - subject:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000095'
+        label: Online documentation
+    predicate:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000554'
+        label: confers competency about
+    object:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000294'
+        label: choosing the appropriate terminology for your data
+  - subject:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000095'
+        label: Online documentation
+    predicate:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000555'
+        label: confers knowledge about
+    object:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000188'
+        label: semantic interoperability
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000335'
+        label: controlled vocabulary
+  - subject:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000095'
+        label: Online documentation
+    predicate:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000560'
+        label: supports implementation of
+    object:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000248'
+        label: findability of digital assets
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000014'
+        label: interoperability of digital assets
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000170'
+        label: reuse of digital assets
 activities:
   before:
   - description: "Have participants read the FAIR Cookbook’s [Introducingcookbook.elixir-europe.org/content/recipes/introduction/brief-FAIR-principles.html to get an idea of what the FAIR principles entail."
@@ -161,18 +181,18 @@ activities:
     learning_outcomes:
     - 5
 additionalResources:
-- title: BioPortal
-  url: https://bioportal.bioontology.org/
-- title: Ontology Lookup Service (OLS)
-  url: https://www.ebi.ac.uk/ols4/
-- title: FAIRsharing
-  url: https://fairsharing.org/
-- title: Linked Open Vocabularies
-  url: https://lov.linkeddata.es/dataset/lov/about
-- title: Wikidara
-  url: https://www.wikidata.org/wiki/Wikidata:Main_Page
-- title: OBO Foundry
-  url: https://obofoundry.org/
+  - title: BioPortal
+    url: 'https://bioportal.bioontology.org/'
+  - title: Ontology Lookup Service (OLS)
+    url: 'https://www.ebi.ac.uk/ols4/'
+  - title: FAIRsharing
+    url: 'https://fairsharing.org/'
+  - title: Linked Open Vocabularies
+    url: 'https://lov.linkeddata.es/dataset/lov/about'
+  - title: Wikidara
+    url: 'https://www.wikidata.org/wiki/Wikidata:Main_Page'
+  - title: OBO Foundry
+    url: 'https://obofoundry.org/'
 prerequisites:
 - A basic understanding of the FAIR principles (Findable, Accessible, Interoperable, Reusable).
 - Familiarity with the concept of metadata and how data are described in structured formats (e.g., spreadsheets or database tables).
@@ -225,15 +245,8 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>**3. From vocabulary to ontology - increasing structure increases machine interpretability of data**</sup>
 
-* <sup>Figure 1 – From Vocabulary to Ontology</sup>
-  <sup>Diagram illustrating Flat list → Hierarchical taxonomy → Ontology with relationships</sup>
-  <sup>**Key Concepts:**</sup>
-  <sup>A controlled vocabulary is a predetermined list of terms used consistently to describe data elements.</sup>
-  <sup>A taxonomy organises terms hierarchically (e.g., broader and narrower concepts), supporting classification and navigation.</sup>
-  <sup>An ontology formally describes concepts and their interrelationships. Ontologies facilitate machine-readable representations of knowledge and support automated reasoning, semantic querying, and data integration.</sup>
-  <sup>Together, these tools tackle semantic heterogeneity, the issue where different systems or communities use different terms to describe similar concepts.</sup>
-* <sup>Figure 2 – Semantic Interoperability Challenge</sup>
-  <sup>Illustration showing:  Dataset A (uses free text),  Dataset B (uses standard codes),  Mapping layer using ontology</sup>
+* <sup>Figure 1 – From Vocabulary to Ontology</sup> <sup>Diagram illustrating Flat list → Hierarchical taxonomy → Ontology with relationships</sup> <sup>**Key Concepts:**</sup> <sup>A controlled vocabulary is a predetermined list of terms used consistently to describe data elements.</sup> <sup>A taxonomy organises terms hierarchically (e.g., broader and narrower concepts), supporting classification and navigation.</sup> <sup>An ontology formally describes concepts and their interrelationships. Ontologies facilitate machine-readable representations of knowledge and support automated reasoning, semantic querying, and data integration.</sup> <sup>Together, these tools tackle semantic heterogeneity, the issue where different systems or communities use different terms to describe similar concepts.</sup>
+* <sup>Figure 2 – Semantic Interoperability Challenge</sup> <sup>Illustration showing:  Dataset A (uses free text),  Dataset B (uses standard codes),  Mapping layer using ontology</sup>
 * <sup>Additional resources: </sup>[<sup>Ontology pipeline</sup>](https://www.linkedin.com/posts/alindnbrg_semanticweb-knowledgemanagement-ontology-activity-7379245164260917248-Uzfu)
 
 <sup>**4. How to find and explore vocabularies/ontologies - prepare the learners for the practical activities**</sup>
@@ -293,18 +306,7 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>Below is a simplified example of a result returned for the query “diabetes”:</sup>
 
-<sup>{</sup>
-<sup>  "collection": \[</sup>
-&#x9;<sup>{</sup>
-<sup>  </sup>	<sup>"prefLabel": "Diabetes mellitus",</sup>
-<sup>  </sup>	<sup>"@id": "http://purl.bioontology.org/ontology/SNOMEDCT/73211009",</sup>
-<sup>  </sup>	<sup>"definition": \[</sup>
-<sup>    </sup>	<sup>"A metabolic disease characterised by hyperglycaemia resulting from defects in insulin secretion, insulin action, or both."</sup>
-<sup>  </sup>	<sup>],</sup>
-<sup>  </sup>	<sup>"ontology": "SNOMEDCT"</sup>
-&#x9;<sup>}</sup>
-<sup>  ]</sup>
-<sup>}</sup>
+<sup>{</sup> <sup>  “collection”: \[</sup> <sup>{</sup> <sup>  “prefLabel”: “Diabetes mellitus”,</sup> <sup>  “@id”: “http://purl.bioontology.org/ontology/SNOMEDCT/73211009”,</sup> <sup>  “definition”: \[</sup> <sup>    “A metabolic disease characterised by hyperglycaemia resulting from defects in insulin secretion, insulin action, or both.”</sup> <sup>  ],</sup> <sup>  “ontology”: “SNOMEDCT”</sup> <sup>}</sup> <sup>  ]</sup> <sup>}</sup>
 
 #### <sup>Interpreting the Response</sup>
 
@@ -323,7 +325,7 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 [<sup>http://purl.bioontology.org/ontology/SNOMEDCT/73211009</sup>](http://purl.bioontology.org/ontology/SNOMEDCT/73211009)
 
-<sup>This ensures that the concept's meaning remains consistent, unambiguous, and machine-interpretable across systems.</sup>
+<sup>This ensures that the concept’s meaning remains consistent, unambiguous, and machine-interpretable across systems.</sup>
 
 <sup>**Figure X – BioPortal API Workflow**</sup>
 
@@ -335,7 +337,7 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>**Example:**</sup>
 
-<sup>curl -X GET "http://data.bioontology.org/search?q\=diabetes"  -H "Authorization: apikey YOUR\_API\_KEY"</sup>
+<sup>curl -X GET “http://data.bioontology.org/search?q\=diabetes”  -H “Authorization: apikey YOUR\_API\_KEY”</sup>
 
 <sup>Participants observe the returned JSON response and identify key elements such as:</sup>
 
@@ -371,8 +373,7 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>**Participants record results in a table:**</sup>
 
-| Term | Preferred Label | Ontology | URI |
-| ---- | --------------- | -------- | --- |
+\| Term | Preferred Label | Ontology | URI | | —- | ————— | ——– | — |
 
 <sup>**Practical exercise – dataset annotation (20 min)**</sup>
 
@@ -394,8 +395,7 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>**Result:**</sup>
 
-| ID | Diagnosis | Ontology\_URI |
-| -- | --------- | ------------- |
+\| ID | Diagnosis | Ontology\_URI | | – | ——— | ————- |
 
 <sup>**Discussion questions:**</sup>
 
@@ -441,14 +441,14 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>**Example query:**</sup>
 
-<sup>curl -X GET "http://data.bioontology.org/search?q\=diabetes" -H "Authorization: apikey YOUR\_API\_KEY"</sup>
+<sup>curl -X GET “http://data.bioontology.org/search?q\=diabetes” -H “Authorization: apikey YOUR\_API\_KEY”</sup>
 
 <sup>**Participants explore:**</sup>
 
 * <sup>different search terms</sup>
 * <sup>restricting results to specific ontologies</sup>
 
-<sup>Example: </sup>[<sup>http://data.bioontology.org/search?q\=diabetes\&ontologies\=SNOMEDCT</sup>](http://data.bioontology.org/search?q=diabetes\&ontologies=SNOMEDCT)
+<sup>Example: </sup>[<sup>http://data.bioontology.org/search?q\=diabetes\\\&ontologies\=SNOMEDCT</sup>](http://data.bioontology.org/search?q=diabetes\\\&ontologies=SNOMEDCT)
 
 <sup>Participants analyse differences between ontologies and discuss concept ambiguity.</sup>
 
@@ -464,22 +464,15 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>`url = "http://data.bioontology.org/search"`</sup>
 
-<sup>`params = {`</sup>
-<sup>`   "q": "diabetes",`</sup>
-<sup>`   "ontologies": "SNOMEDCT"`</sup>
-<sup>`}`</sup>
+<sup>`params = {`</sup> <sup>`  "q": "diabetes",`</sup> <sup>`  "ontologies": "SNOMEDCT"`</sup> <sup>`}`</sup>
 
-<sup>`headers = {`</sup>
-<sup>`   "Authorization": f"apikey {API_KEY}"`</sup>
-<sup>`}`</sup>
+<sup>`headers = {`</sup> <sup>`  "Authorization": f"apikey {API_KEY}"`</sup> <sup>`}`</sup>
 
 <sup>`response = requests.get(url, params=params, headers=headers)`</sup>
 
 <sup>`data = response.json()`</sup>
 
-<sup>`for result in data["collection"]:`</sup>
-<sup>`   print("Label:", result["prefLabel"])`</sup>
-<sup>`   print("URI:", result["@id"])`</sup>
+<sup>`for result in data["collection"]:`</sup> <sup>`  print("Label:", result["prefLabel"])`</sup> <sup>`  print("URI:", result["@id"])`</sup>
 
 <sup>Participants modify the script to query different concepts. </sup>
 
