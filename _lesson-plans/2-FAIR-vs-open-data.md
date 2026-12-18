@@ -392,82 +392,9 @@ tasks:
       requirements—and select the most appropriate data repository for
       publication.
 ---
-**Option A: Zenodo**                           &#x20;
-
-A massive, free global generalist repository hosted by CERN. It assigns an automatic DOI and allows anyone to upload anything instantly. It has a "Restricted Access" feature where you can post the metadata openly but keep the files hidden unless you manually approve a user's request.
-
-
-
-
-
-**Option B: DataverseNL**
-
-A secure, institutional/national repository network used by Dutch universities. It offers dedicated, long-term curation support, lets you publish metadata seamlessly, and provides built-in, highly structured "restricted data" workflows that comply strictly with European institutional guidelines.
-
-
-
-
-
-**Option C: Qualitative Data Repository (QDR)**
-
-A domain-specific repository explicitly designed for archiving qualitative and multi-method social science data. It specializes in digital security protocols for sensitive interview transcripts and human participant data, offering expert review of metadata before it goes live.
-
-
-
-
-
-* **Debriefing choices:**&#x20;
-
-When the groups make their choice and present their arguments, there isn't one single "perfect" answer, but there are distinct advantages
-they should *explain*:
-
-**If they choose DataverseNL:** This is an excellent choice if Dr.
-Alcaraz is based at a Dutch institution. It ensures local institutional
-compliance, provides institutional backing, and has reliable
-infrastructure for restricted-access metadata.
-
-**If they choose QDR (Domain-Specific):** This is technically the
-Gold Standard according to the repository selection hierarchy
-(*domain-specific first*). Because QDR specializes in qualitative data,
-their curators will actually look at the metadata to ensure no
-identifying information about the children accidentally slipped into the abstract or project description.
-
-**If they choose Zenodo:** While highly accessible and great for rapid
-DOI generation, it is a generalist repository. It lacks the human-curated oversight that a highly sensitive project involving minors
-might require to prevent accidental data leaks in the public text
-fields.
-\- time: '20'
-\- type: Case Study
-\- level: intermediate
-
-learning\_outcome: 4
-activities: >-
-**Exercise:** **Explaining the Challenges of Making data Open**
-
-Project a fake, high-risk research snippet on your Mentimeter screen. Tell the students:  (e.g.) You want to share this raw study dataset openly on GitHub today. Look at the text—which details are a massive legal or ethical hazard if published?
-
-
-
-**2.The Mentimeter Vote:**
-
-Time 2 - 5 minutes
-
-Have students select from a multiple-choice list or use a word cloud to flag the dangerous data points. Ask them to think about GDPR,
-Participant Privacy, and Intellectual Property
-
-&#x20;**3.The Peer Explanation Debrief:** &#x20;
-
-Turn to the class and ask: "Why can't we just use a simple 'Find and
-Replace' to delete the names and call it a day?" Have 2 or 3 students
-explain the hidden challenges of anonymization.
-time: '10'
-type: Open Discussion
-level: beginner
-after: \[]
-
 ***
 
-## Core Topics Covered:
+## **Core Topics Covered:**
 
 | Topic / Module                                                   | Target Competency Level          |
 | ---------------------------------------------------------------- | -------------------------------- |
