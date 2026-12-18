@@ -164,8 +164,6 @@ activities:
         record:&#x20;
 
 
-
-
         Vivas-Romero, M., & Palmen, O. (2026, May 22). DMP Training Session
         MUMC+ FHML. Zenodo.
         [https://doi.org/10.5281/zenodo.20344397](https://doi.org/10.5281/zenodo.20344397)
@@ -174,17 +172,21 @@ activities:
       level: beginner
       learning_outcomes:
         - 1
-    - title: Browse the Template
+    - title: Review DMP Template
       description: >-
-        Review the provided DMP template and identify its main, high-level
-        components (e.g., data collection, storage, ethics, archiving).
+        1. **1.Review the provided DMP template** and identify its main,
+        high-level components (e.g., data collection, storage, ethics,
+        archiving).
 
-        2. **Flag the Friction Points:** Highlight any questions, sections, or
+
+        2\. **Flag the Friction Points:** Highlight any questions, sections, or
         wording in the template that seem confusing, tricky, or difficult to
         explain.
 
-        3. **Prepare Questions:** Come to the session with at least one question
-        for the trainer regarding how to interpret or complete the template.
+
+        3\. **Prepare Questions:** Come to the session with at least one
+        question for the trainer regarding how to interpret or complete the
+        template.
 
 
         **2.0 Debriefing:**&#x20;
@@ -206,7 +208,7 @@ activities:
 
         * **Step 2: The Question Harvest:** Ask the participants who *did*
         review the template to share their thoughts.
-          * *Trainer Prompts to the Room:*
+          * ***Trainer Prompts to the Room:***
             * *"For those who had a chance to look at the document, which section felt the most intimidating or confusing?"*
             * *"What questions did you write down for me about how this template is structured?"*
         * **Step 3: The Gateway to the Lesson:** Use their answers to transition
