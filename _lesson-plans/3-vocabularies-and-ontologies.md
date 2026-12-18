@@ -283,13 +283,7 @@ tasks:
   - title: Practical Exercises
   - title: Plenary discussion
 ---
-***
-
-1.
-
-***
-
-**Elements for the Introductory Lesson**&#x20;
+1. **Elements for the Introductory Lesson**&#x20;
 
 <sup>**Introductory presentation**</sup>
 
