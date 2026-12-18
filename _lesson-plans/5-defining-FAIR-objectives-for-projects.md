@@ -158,10 +158,15 @@ activities:
       level: beginner
       learning_outcomes:
         - 1
+  during:
     - title: DMP lecture
       description: >-
-        For this part you can use the available lecture in this Zenodo
-        record:&#x20;
+        #### DMP lecture
+
+
+
+
+        For this part you can use the available lecture in this Zenodo record:
 
 
         Vivas-Romero, M., & Palmen, O. (2026, May 22). DMP Training Session
@@ -172,24 +177,26 @@ activities:
       level: beginner
       learning_outcomes:
         - 1
-    - title: Review DMP Template
+    - title: Evaluating a DMP template
       description: >-
-        1. **1.Review the provided DMP template** and identify its main,
-        high-level components (e.g., data collection, storage, ethics,
-        archiving).
+        #### **Browse the Template**
 
 
-        2\. **Flag the Friction Points:** Highlight any questions, sections, or
+
+
+        Review the provided DMP template and identify its main, high-level
+        components (e.g., data collection, storage, ethics, archiving).
+
+
+        1. **Flag the Friction Points:** Highlight any questions, sections, or
         wording in the template that seem confusing, tricky, or difficult to
         explain.
 
-
-        3\. **Prepare Questions:** Come to the session with at least one
-        question for the trainer regarding how to interpret or complete the
-        template.
+        2. **Prepare Questions:** Come to the session with at least one question
+        for the trainer regarding how to interpret or complete the template.
 
 
-        **2.0 Debriefing:**&#x20;
+        **2.0 Debriefing:**
 
 
         **Time:** 5–10 minutes at the very beginning of the live session.
@@ -197,28 +204,29 @@ activities:
 
         Because this pre-work was optional, do not assume everyone did it.
         Instead, use the debriefing to bridge the gap between those who prepared
-        and those who didn't.
+        and those who didn’t.
 
 
         * **Step 1: The Visual Anchoring:** Display the template on the main
         screen. Run a 2-minute rapid walkthrough pointing out the main
-        components (e.g., *"Section 1 is Administrative, Section 2 is Data
-        Collection, Section 3 covers Ethics..."*). This catches up anyone who
-        didn't read it at home.
+        components (e.g., *“Section 1 is Administrative, Section 2 is Data
+        Collection, Section 3 covers Ethics…“*). This catches up anyone who
+        didn’t read it at home.
 
         * **Step 2: The Question Harvest:** Ask the participants who *did*
         review the template to share their thoughts.
-          * ***Trainer Prompts to the Room:***
-            * *"For those who had a chance to look at the document, which section felt the most intimidating or confusing?"*
-            * *"What questions did you write down for me about how this template is structured?"*
+          * *Trainer Prompts to the Room:*
+            * *“For those who had a chance to look at the document, which section felt the most intimidating or confusing?”*
+            * *“What questions did you write down for me about how this template is structured?”*
         * **Step 3: The Gateway to the Lesson:** Use their answers to transition
         into the main lecture.
-      duration_min: 30
-      type: Independent Learning
+      duration_min: 20
+      type: workshop
       level: beginner
       learning_outcomes:
-        - 1
-  during:
+        - 2
+        - 3
+        - 4
     - title: Filling out a DMP
       description: >-
         **Learning Objective:** Have participants fill out a DMP complete and it
