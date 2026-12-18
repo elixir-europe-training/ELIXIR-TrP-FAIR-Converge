@@ -37,7 +37,7 @@ learning_outcomes:
     levels:
       - expert
 additionalResources:
-  - title: '3. Data Licenses '
+  - title: 3. Data Licenses
     url: >-
       https://faircookbook.elixir-europe.org/content/recipes/reusability/ATI_licensing_data.html
   - title: How to license data
@@ -47,7 +47,25 @@ activities:
   before:
     - title: Attribution
       description: >-
+        **Have participants read the following:**&#x20;
+
+
+        **Title:** License data
+
+
+        **Source:**
+        [https://faircookbook.elixir-europe.org/content/recipes/reusability/ATI\_licensing\_data.html](https://faircookbook.elixir-europe.org/content/recipes/reusability/ATI_licensing_data.html)
+
+
+
+
+        **After the reading participants should know the following:**&#x20;
+
+
+
+
         How to properly credit the original data owner.
+
 
         * **Permissions:** What you are allowed to modify, transform, or
         redistribute.
