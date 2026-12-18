@@ -1,7 +1,7 @@
 ---
 number: 4.3
 title: Data vocabularies and ontologies
-status: in_progress
+status: ready_for_review
 layout: lesson-plan
 permalink: /plan/vocabularies-and-ontologies/
 redirect_from:
@@ -257,17 +257,19 @@ summary: >-
   vocabulary.
 doi: 10.5072/zenodo.627845
 zenodo_concept_doi: 10.5072/zenodo.627844
-zenodo_hash: 1872427968fac38e
+zenodo_hash: 3e8af335d6f7e3ab
 ---
 ***
 
-### Added value
+1. **- Added value Materials**&#x20;
+
+
 
 Ontologies and vocabularies enhance standardisation and foster a shared understanding between people and machines, thereby increasing the semantic interoperability of digital resources. By providing a common framework for organising knowledge, they promote the discovery of relevant scientific information, improve data mining and analysis, and support the development of intelligent systems.
 
 ## References
 
-* [>800 terminologies](https://fairsharing.org/search?fairsharingRegistry=Standard\&recordType=terminology_artefact\&page=1) listed within FAIRsharing.
+* [> 800 terminologies](https://fairsharing.org/search?fairsharingRegistry=Standard\&recordType=terminology_artefact\&page=1) listed within FAIRsharing.
 * FAIRsharing’s educational factsheet on standards, including terminologies
 * [https://faircookbook.elixir-europe.org/content/recipes/interoperability/introduction-terminologies-ontologies.html](https://faircookbook.elixir-europe.org/content/recipes/interoperability/introduction-terminologies-ontologies.html)
 * [https://faircookbook.elixir-europe.org/content/recipes/interoperability/selecting-ontologies.html](https://faircookbook.elixir-europe.org/content/recipes/interoperability/selecting-ontologies.html)
@@ -277,112 +279,11 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 ***
 
-## <sup>Content - Details & information for the activities of the lesson plan</sup>
+##
 
-### <sup>Introductory presentation</sup>
+* **-Elements for the practical exercise**&#x20;
 
-<sup>Provide a clear overview of what ontologies and vocabularies are, how they differ, and why they matter for structuring and enriching metadata, using examples tailored to the audience’s domain (e.g., biology, social sciences, cultural heritage). Explain how ontologies support consistency, interoperability, and meaningful metadata. The lecture should explain semantic heterogeneity and show examples of how vocabularies and ontologies solve it.</sup>
 
-#### <sup>Information to include in the presentation:</sup>
-
-<sup>**1. Why metadata needs semantic structure - short explanation of why metadata alone is not enough**</sup>
-
-* <sup>Metadata can be ambiguous without standardised terms (e.g., “mouse” the animal vs. “mouse” the device).</sup>
-* <sup>Different disciplines may use different labels for the same concept (semantic heterogeneity)</sup>
-* <sup>Machines cannot make assumptions - semantic structure makes data understandable, linkable, and interoperable.</sup>
-* <sup>Controlled vocabularies and ontologies enable FAIR-aligned metadata (Interoperable & Reusable)</sup>
-* <sup>Additional resources: </sup>[<sup>FAIR Principles</sup>](https://www.go-fair.org/fair-principles/)
-
-<sup>**2. Semantic heterogeneity**</sup>
-
-* <sup>Different, independently developed, or used data systems represent the same real-world concept with different meanings, interpretations, or terminology. </sup>
-* <sup>Ontologies help solve the problem by (i) defining the relations in terms such as is-a, part-of, causes, measured-by, (ii) enabling semantic search (e.g. find all participants that are born in the Netherlands), (iii) supporting data integration across disciplines and repositories, (iv) allowing machines to infer new knowledge through automated reasoning</sup>
-* <sup>Possible examples: Synonyms: “physician” vs. “doctor”, Different levels of detail: “disease” vs. “infectious disease”, Domain-specific variation: “culture” (biology) vs. “culture” (anthropology), Different coding systems: ICD-11 vs. SNOMED CT</sup>
-
-<sup>**3. From vocabulary to ontology - increasing structure increases machine interpretability of data**</sup>
-
-* <sup>Figure 1 – From Vocabulary to Ontology</sup>
-  <sup>Diagram illustrating Flat list → Hierarchical taxonomy → Ontology with relationships</sup>
-  <sup>**Key Concepts:**</sup>
-  <sup>A controlled vocabulary is a predetermined list of terms used consistently to describe data elements.</sup>
-  <sup>A taxonomy organises terms hierarchically (e.g., broader and narrower concepts), supporting classification and navigation.</sup>
-  <sup>An ontology formally describes concepts and their interrelationships. Ontologies facilitate machine-readable representations of knowledge and support automated reasoning, semantic querying, and data integration.</sup>
-  <sup>Together, these tools tackle semantic heterogeneity, the issue where different systems or communities use different terms to describe similar concepts.</sup>
-* <sup>Figure 2 – Semantic Interoperability Challenge</sup>
-  <sup>Illustration showing:  Dataset A (uses free text),  Dataset B (uses standard codes),  Mapping layer using ontology</sup>
-* <sup>Additional resources: </sup>[<sup>Ontology pipeline</sup>](https://www.linkedin.com/posts/alindnbrg_semanticweb-knowledgemanagement-ontology-activity-7379245164260917248-Uzfu)
-
-<sup>**4. How to find and explore vocabularies/ontologies - prepare the learners for the practical activities**</sup>
-
-* <sup>There are look-up tools, e.g. BioPortal, Ontology Lookup Service, FAIRSharing, Linked Open Vocabularies, OBO Foundry, Wikidata</sup>
-* <sup>Good vocabulary or ontology follows best practices</sup>
-
-<sup>**Additional resources:** </sup>[<sup>W3C Best practices for publishing vocabularies</sup>](https://www.w3.org/TR/dwbp/)<sup>, </sup>[<sup>OBO Best practices</sup>](https://obofoundry.org/principles/fp-000-summary.html)
-
-# <sup>Workshop: Searching for Ontology Terms Using the BioPortal API</sup>
-
-## <sup>Implementation Routes</sup>
-
-<sup>The workshop can be adapted to different audience levels. The following three routes vary in depth, technical complexity, and learning focus. Educators may select the route that best matches the participants’ experience level and available time.</sup>
-
-## <sup>Route 1 – Beginner</sup>
-
-<sup>**Target audience:** Early career researchers, PhD students, research support staff</sup>
-
-<sup>**Focus:** Understanding how ontologies can be accessed programmatically and why persistent identifiers are important for semantic interoperability.</sup>
-
-<sup>**Outcome emphasis:** Primarily Understanding ★, light Application ★★</sup>
-
-<sup>**Suggested duration:** 60–90 minutes</sup>
-
-### <sup>Structure</sup>
-
-#### <sup>Concept introduction (15 min, lecture)</sup>
-
-<sup>Ontology lookup services allow researchers to find standardised concepts and identifiers that describe data consistently across systems.</sup>
-
-<sup>Instead of manually browsing ontology portals, these services can also be accessed programmatically using an API (Application Programming Interface).</sup>
-
-<sup>An API enables software systems to communicate with each other in a structured way. The BioPortal API allows users to send search queries and retrieve ontology concepts, their definitions, and their persistent identifiers.</sup>
-
-#### <sup>A typical API request includes three components:</sup>
-
-<sup>**Request URI**</sup>
-
-<sup>Example search query: </sup>[<sup>http://data.bioontology.org/search?q\=diabetes</sup>](http://data.bioontology.org/search?q=diabetes)
-
-<sup>The parameter q\=diabetes instructs the API to search for ontology concepts related to the term diabetes.</sup>
-
-<sup>**Headers**</sup>
-
-<sup>The BioPortal API requires an authentication header containing the user’s API key:</sup>
-
-<sup>**Authorization:** apikey YOUR\_API\_KEY</sup>
-
-<sup>The API key identifies the user and allows controlled access to the service.</sup>
-
-<sup>**Response format**</sup>
-
-<sup>The API returns results in JSON (JavaScript Object Notation), a structured data format commonly used for exchanging data between systems.</sup>
-
-#### <sup>Example BioPortal API Response (simplified)</sup>
-
-<sup>Below is a simplified example of a result returned for the query “diabetes”:</sup>
-
-<sup>{</sup>
-<sup>  "collection": \[</sup>
-&#x9;<sup>{</sup>
-<sup>  </sup>	<sup>"prefLabel": "Diabetes mellitus",</sup>
-<sup>  </sup>	<sup>"@id": "http://purl.bioontology.org/ontology/SNOMEDCT/73211009",</sup>
-<sup>  </sup>	<sup>"definition": \[</sup>
-<sup>    </sup>	<sup>"A metabolic disease characterised by hyperglycaemia resulting from defects in insulin secretion, insulin action, or both."</sup>
-<sup>  </sup>	<sup>],</sup>
-<sup>  </sup>	<sup>"ontology": "SNOMEDCT"</sup>
-&#x9;<sup>}</sup>
-<sup>  ]</sup>
-<sup>}</sup>
-
-#### <sup>Interpreting the Response</sup>
 
 <sup>**Key elements in the JSON response include:**</sup>
 
@@ -399,7 +300,7 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 [<sup>http://purl.bioontology.org/ontology/SNOMEDCT/73211009</sup>](http://purl.bioontology.org/ontology/SNOMEDCT/73211009)
 
-<sup>This ensures that the concept's meaning remains consistent, unambiguous, and machine-interpretable across systems.</sup>
+<sup>This ensures that the concept’s meaning remains consistent, unambiguous, and machine-interpretable across systems.</sup>
 
 <sup>**Figure X – BioPortal API Workflow**</sup>
 
@@ -411,7 +312,7 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>**Example:**</sup>
 
-<sup>curl -X GET "http://data.bioontology.org/search?q\=diabetes"  -H "Authorization: apikey YOUR\_API\_KEY"</sup>
+<sup>curl -X GET “http://data.bioontology.org/search?q\=diabetes”  -H “Authorization: apikey YOUR\_API\_KEY”</sup>
 
 <sup>Participants observe the returned JSON response and identify key elements such as:</sup>
 
@@ -447,8 +348,7 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>**Participants record results in a table:**</sup>
 
-| Term | Preferred Label | Ontology | URI |
-| ---- | --------------- | -------- | --- |
+\| Term | Preferred Label | Ontology | URI | | —- | ————— | ——– | — |
 
 <sup>**Practical exercise – dataset annotation (20 min)**</sup>
 
@@ -470,8 +370,7 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>**Result:**</sup>
 
-| ID | Diagnosis | Ontology\_URI |
-| -- | --------- | ------------- |
+\| ID | Diagnosis | Ontology\_URI | | – | ——— | ————- |
 
 <sup>**Discussion questions:**</sup>
 
@@ -517,14 +416,14 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>**Example query:**</sup>
 
-<sup>curl -X GET "http://data.bioontology.org/search?q\=diabetes" -H "Authorization: apikey YOUR\_API\_KEY"</sup>
+<sup>curl -X GET “http://data.bioontology.org/search?q\=diabetes” -H “Authorization: apikey YOUR\_API\_KEY”</sup>
 
 <sup>**Participants explore:**</sup>
 
 * <sup>different search terms</sup>
 * <sup>restricting results to specific ontologies</sup>
 
-<sup>Example: </sup>[<sup>http://data.bioontology.org/search?q\=diabetes\&ontologies\=SNOMEDCT</sup>](http://data.bioontology.org/search?q=diabetes\&ontologies=SNOMEDCT)
+<sup>Example: </sup>[<sup>http://data.bioontology.org/search?q\=diabetes\\\&ontologies\=SNOMEDCT</sup>](http://data.bioontology.org/search?q=diabetes\\\&ontologies=SNOMEDCT)
 
 <sup>Participants analyse differences between ontologies and discuss concept ambiguity.</sup>
 
@@ -540,22 +439,15 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>`url = "http://data.bioontology.org/search"`</sup>
 
-<sup>`params = {`</sup>
-<sup>`   "q": "diabetes",`</sup>
-<sup>`   "ontologies": "SNOMEDCT"`</sup>
-<sup>`}`</sup>
+<sup>`params = {`</sup> <sup>`  "q": "diabetes",`</sup> <sup>`  "ontologies": "SNOMEDCT"`</sup> <sup>`}`</sup>
 
-<sup>`headers = {`</sup>
-<sup>`   "Authorization": f"apikey {API_KEY}"`</sup>
-<sup>`}`</sup>
+<sup>`headers = {`</sup> <sup>`  "Authorization": f"apikey {API_KEY}"`</sup> <sup>`}`</sup>
 
 <sup>`response = requests.get(url, params=params, headers=headers)`</sup>
 
 <sup>`data = response.json()`</sup>
 
-<sup>`for result in data["collection"]:`</sup>
-<sup>`   print("Label:", result["prefLabel"])`</sup>
-<sup>`   print("URI:", result["@id"])`</sup>
+<sup>`for result in data["collection"]:`</sup> <sup>`  print("Label:", result["prefLabel"])`</sup> <sup>`  print("URI:", result["@id"])`</sup>
 
 <sup>Participants modify the script to query different concepts. </sup>
 

@@ -356,6 +356,28 @@ take_home: >-
   into a smooth, proactive research strategy.
 doi: 10.5072/zenodo.627821
 zenodo_concept_doi: 10.5072/zenodo.627820
-zenodo_hash: 55f08466525d7820
+zenodo_hash: 7ffa834804cfe753
+delivery_format: hybrid
+levels:
+  - beginner
+tasks:
+  - title: Context and Assets of the Data Management Plan
+    description: >-
+      In this phase the trainer explains the core of a Data Management Plan, and
+      why it is relevant at an institutional, national and international level.
+      The trainer also explains the foundational core of a DMP and its shifting
+      role from a bureaucratic hurdle to an essential asset.
+  - title: The when and how of a DMP in the research process at MUMC+
+    description: >-
+      The trainer then delves into the phases of the Research Life Cycle and
+      where a DMP is located at within this cycle. The trainer connects the
+      document directly to the timeline of everyday scientific work.
+  - title: 'Practical Part: Working with the DMP & Data Steward Feedback'
+    description: Facilitate Participants filling out their own DMP form
+  - title: 'Practical Part: Work with the DMP and send to a Data Steward​:'
+    description: >-
+      The trainer then divides the group into pairs, depending on the number of
+      participants. The participants will now work on their own DMPs and debrief
+      about them in the later section.
 ---
 
