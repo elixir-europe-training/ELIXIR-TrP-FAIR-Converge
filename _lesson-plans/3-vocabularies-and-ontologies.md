@@ -276,6 +276,12 @@ take_home: >-
   and linking your data to persistent URIs (via lookup services like OLS or
   BioPortal), you ensure both humans and machines interpret your concepts the
   same way across systems
+delivery_format: in_person
+tasks:
+  - title: Introductory Readings
+  - title: Lecture
+  - title: Practical Exercises
+  - title: Plenary discussion
 ---
 ***
 
@@ -285,11 +291,7 @@ take_home: >-
 
 **Elements for the Introductory Lesson**&#x20;
 
-
-
 <sup>**Introductory presentation**</sup>
-
-
 
 <sup>**Summary**: </sup>
 
@@ -339,8 +341,6 @@ take_home: >-
 <sup>The workshop can be adapted to different audience levels. The following three routes vary in depth, technical complexity, and learning focus. Educators may select the route that best matches the participants’ experience level and available time.</sup>
 
 <sup>**Route 1 – Beginner**</sup>
-
-
 
 <sup>**Target audience:** Early career researchers, PhD students, research support staff</sup>
 
@@ -397,8 +397,6 @@ take_home: >-
 <sup>  ]</sup>
 <sup>}</sup>
 
-
-
 <sup>**Interpreting the Response**</sup>
 
 <sup>**Key elements in the JSON response include:**</sup>
@@ -434,23 +432,17 @@ take_home: >-
 
 <sup>curl -X GET "http://data.bioontology.org/search?q\=diabetes"  -H "Authorization: apikey YOUR\_API\_KEY"</sup>
 
-
-
 <sup>**Participants observe the returned JSON response and identify key elements such as:**</sup>
 
 * <sup>preferred term label</sup>
 * <sup>ontology source</sup>
 * <sup>concept URI</sup>
 
-
-
 <sup>**Discussion questions:**</sup>
 
 * <sup>What information does the API return?</sup>
 * <sup>Which ontology defines the concept?</sup>
 * <sup>Why is the URI important for interoperability?</sup>
-
-
 
 <sup>**Guided exploration (25 min, hands-on activity)**</sup>
 
@@ -460,23 +452,17 @@ take_home: >-
 * <sup>Postman</sup>
 * <sup>Hoppscotch or another browser-based API client</sup>
 
-
-
 <sup>**Participants search for several terms such as:**</sup>
 
 * <sup>diabetes</sup>
 * <sup>asthma</sup>
 * <sup>hypertension</sup>
 
-
-
 <sup>**For each concept they identify:**</sup>
 
 * <sup>preferred label</sup>
 * <sup>ontology source</sup>
 * <sup>concept URI</sup>
-
-
 
 <sup>**Participants record results in a table.**</sup>
 
@@ -494,15 +480,11 @@ take_home: >-
 | 2  | asthma       |
 | 3  | hypertension |
 
-
-
 <sup>**Task:**</sup>
 
 1. <sup>Use the BioPortal API to search for each diagnosis.</sup>
 2. <sup>Retrieve the corresponding ontology URI.</sup>
 3. <sup>Add a new column Ontology\_URI.</sup>
-
-
 
 <sup>**Result:**</sup>
 
@@ -514,8 +496,6 @@ take_home: >-
 * <sup>How does this improve FAIR interoperability?</sup>
 * <sup>What risks arise when automatically selecting the first search result?</sup>
 
-
-
 <sup>**Reflection discussion (10 min)**</sup>
 
 <sup>**Participants discuss:**</sup>
@@ -523,8 +503,6 @@ take_home: >-
 * <sup>challenges encountered when selecting ontology terms</sup>
 * <sup>how incorrect annotations may affect data integration</sup>
 * <sup>when new ontology terms may need to be requested</sup>
-
-
 
 <sup>The discussion should emphasise validation, documentation, and governance of ontology mappings.</sup>
 
@@ -560,14 +538,10 @@ take_home: >-
 
 <sup>curl -X GET "http://data.bioontology.org/search?q\=diabetes" -H "Authorization: apikey YOUR\_API\_KEY"</sup>
 
-
-
 <sup>**Participants explore:**</sup>
 
 * <sup>different search terms</sup>
 * <sup>restricting results to specific ontologies</sup>
-
-
 
 <sup>Example: </sup>[<sup>http://data.bioontology.org/search?q\=diabetes\&ontologies\=SNOMEDCT</sup>](http://data.bioontology.org/search?q=diabetes\&ontologies=SNOMEDCT)
 
@@ -602,8 +576,6 @@ take_home: >-
 <sup>   print("Label:", result\["prefLabel"])</sup>
 <sup>   print("URI:", result\["@id"])</sup>
 
-
-
 <sup>Participants modify the script to query different concepts. </sup>
 
 <sup>Dataset annotation exercise (40 min)</sup>
@@ -633,8 +605,6 @@ take_home: >-
 
 <sup>Suggested duration: Half-day workshop</sup>
 
-
-
 <sup>Structure</sup>
 
 <sup>Rapid framing (10 min)</sup>
@@ -661,8 +631,6 @@ take_home: >-
 
 <sup>Participants design a conceptual workflow integrating ontology lookup into a data pipeline.</sup>
 
-
-
 <sup>**Example workflow:**</sup>
 
 <sup>Dataset → Concept extraction → BioPortal API query → URI retrieval → Semantic annotation → Data integration</sup>
@@ -688,11 +656,6 @@ take_home: >-
 * <sup>automation and manual validation</sup>
 * <sup>scalability and precision</sup>
 * <sup>ontology reuse and extension</sup>
-
-
-
-
-
 * **-Elements for the practical exercise**&#x20;
 
 <sup>**Key elements in the JSON response include:**</sup>
@@ -703,8 +666,6 @@ take_home: >-
 | @id        | Persistent identifier (URI) for the ontology concept |
 | definition | Formal description of the concept                    |
 | ontology   | Source ontology providing the concept                |
-
-
 
 1. **- Added value Materials**&#x20;
 
