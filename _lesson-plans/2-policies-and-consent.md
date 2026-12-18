@@ -24,6 +24,7 @@ learning_outcomes:
   - title: Identify when and how to properly credit an original data owner.
     levels:
       - beginner
+      - intermediate
   - title: >-
       Determine whether a dataset permits modification and redistribution based
       on its license.
@@ -36,7 +37,7 @@ learning_outcomes:
     levels:
       - expert
 additionalResources:
-  - title: '3. Data Licenses '
+  - title: 3. Data Licenses
     url: >-
       https://faircookbook.elixir-europe.org/content/recipes/reusability/ATI_licensing_data.html
   - title: How to license data
@@ -46,7 +47,25 @@ activities:
   before:
     - title: Attribution
       description: >-
+        **Have participants read the following:**&#x20;
+
+
+        **Title:** License data
+
+
+        **Source:**
+        [https://faircookbook.elixir-europe.org/content/recipes/reusability/ATI\_licensing\_data.html](https://faircookbook.elixir-europe.org/content/recipes/reusability/ATI_licensing_data.html)
+
+
+
+
+        **After the reading participants should know the following:**&#x20;
+
+
+
+
         How to properly credit the original data owner.
+
 
         * **Permissions:** What you are allowed to modify, transform, or
         redistribute.
@@ -59,13 +78,226 @@ activities:
       learning_outcomes:
         - 1
   during:
-    - title: Have the participants Evaluate the following 3 Scenarios
+    - title: Lecture
       description: >-
-        &#x20;
+        **Instructor Goal:**&#x20;
+
+
+        Walk participants through data licensing choices without drowning them
+        in legal jargon. Focus on practical research impacts.
+
+
+        ### Section 1: Setting the Hook — Public Accessibility vs. Legal
+        Reusability
+
+
+
+
+        **What to say / emphasize to your class:**
+
+
+
+
+        > "Before we dive into the licenses themselves, we need to clear up a
+        massive myth in open research. Many researchers think that if they
+        upload a dataset to Zenodo, Figshare, or an institutional repository,
+        it’s automatically 'open' for anyone to use. \*\*That is legally
+        incorrect.\*\*In most legal jurisdictions, if you post a dataset online
+        without an explicit license attached, the default legal status is **'All
+        Rights Reserved.'** That means even if your *intention* was to share it
+        openly, another scientist cannot legally copy, modify, combine, or build
+        upon your dataset without asking your written permission first.
+
+        >
+
+        > A **Data License** is simply a standardized contract or waiver that
+        tells the world exactly what they can and cannot do with your
+        dataset—saving everyone time and legal headaches.
+
+        >
+
+        >
+
+
+        ### **Section 2: Creative Commons (CC) Framework**
+
+
+
+
+        **Instructor Note:**
+
+
+        &#x20;Start with the permission building blocks before showing full
+        licenses. It keeps students from feeling overwhelmed by acronyms.
+
+
+
+
+        #### **2.1 Breaking Down the Permission Marks**
+
+
+        **Explain that CC licenses act like building blocks using two-letter
+        tags:**
+
+
+
+
+        * **BY (Attribution):** "You can use this, but you must give me credit."
+
+        * **NC (Non-Commercial):** "You can use this, but only for
+        non-commercial purposes."
+
+        * **ND (No-Derivatives):** "You can copy and share this, but you cannot
+        alter or remix it."
+
+        * **SA (Share-Alike):** "You can remix this, but you must share your new
+        version under the exact same license."
+
+
+        > **Class Example to Use:**"If you see **CC BY-ND**, what does that
+        mean? It means a user must credit you (BY), and they can share exact
+        copies, but they *cannot* adapt or modify your dataset (ND).
+
+        >
+
+        >
+
+
+        #### **2.2 Deep Dive: Recommended Licenses for Data**
+
+
+
+
+        **Emphasize these two primary options for research outputs:**
+
+
+
+
+        * **CC0 (Public Domain Dedication):**
+          * *Instructor emphasis:* Call this the **gold standard** for raw data and metadata.
+          * *Why?* Explain **attribution stacking**. "If a researcher combines 50 different datasets that all require attribution (CC BY), anyone using that new mega-dataset technically has to cite 50 different sources in a specific legal format. CC0 waives all rights completely, eliminating this legal hurdle for big data projects."
+        * **CC BY 4.0:**
+          * *Instructor emphasis:* Excellent for curated datasets, research papers, and figures where standard academic credit is expected.
+
+        #### **2.3 Warning Your Students About NC and ND**
+
+
+        **Instructor Note:**
+
+
+        &#x20;Spend extra time here! Researchers often instinctively choose NC
+        or ND without realizing how destructive they are to open science.
+
+
+        > **Why warn against CC-NC (Non-Commercial)?**"Researchers choose NC
+        because they don't want 'companies profiting off their work.' But in
+        practice, 'non-commercial' is legally fuzzy. It blocks public-private
+        research partnerships, hinders AI/Machine Learning models trained by
+        mixed teams, and stops non-profit startups or commercial spin-offs from
+        translating research into real-world applications.
+
+        >
+
+        >
+
+        >
+
+        > **Why warn against CC-ND (No-Derivatives)?**
+
+        >
+
+        > ND is a death sentence for data integration pipelines. Cleaning data,
+        changing file formats, translating column headers, or merging two tables
+        technically creates a 'derivative work.' An ND license strictly forbids
+        this, making the data useless for automated data pipelines."
+
+
+        ### Section 3: Open Data Commons (ODC)
+
+
+
+
+        **Instructor Transition:**&#x20;
+
+
+
+
+        "Now, why do we need Open Data Commons if we already have Creative
+        Commons?"
+
+
+
+
+        **What to explain to your class:**
+
+
+
+
+        > "Creative Commons was built for traditional copyrighted works like
+        text, images, and music. However, databases have a unique legal
+        structure—especially in places like Europe, which has a specific
+        'Database Right' separate from copyright.
+
+        >
+
+        >
+
+        >
+
+        > **Open Data Commons (ODC)** licenses were written specifically for
+        databases, separating the structure of the database from the data points
+        inside it.
+
+        >
+
+        >
+
+
+        Point your participants to the Open Data Commons documentation and cover
+        their 3 core licenses:
+
+
+        1. **PDDL (Public Domain Dedication and License):** The ODC equivalent
+        of CC0. Complete waiver of rights.
+
+        2. **ODC-By (Attribution License):** Equivalent to CC BY. Reusers can do
+        anything, provided they cite the database.
+
+        3. **ODbL (Open Database License):** An attribution + "Share-Alike"
+        license. Reusers can remix the database, but any new database they
+        create using your data *must* also be released under ODbL.
+
+
+        ### **Section 4: National, Governmental, and Institutional Contexts**
+
+
+
+
+        **Closing advice for the instructor to share:**
+
+
+        > "Wrap up by telling your participants to always check local and funder
+        mandates before picking a license. Many public funding bodies (like
+        Horizon Europe or NIH) or institutional repositories have default
+        licensing requirements.For example, some government agencies require an
+        **Open Government Licence (OGL)**, and many universities now mandate
+        **CC0 for all research metadata**.
+      duration_min: 30
+      type: Lecture
+      level: beginner
+      learning_outcomes:
+        - 2
+    - title: Scenario Discussion
+      description: >-
+        &#x20;**Have the participants Evaluate the following 3 Scenarios**
+
+
 
 
         The scenarios will come back at the end of the course in a more in-depth
         follow-up discussion:&#x20;
+
+
 
 
         #### **Instructions for Participants:**
@@ -134,169 +366,13 @@ activities:
         demographic data. CC-NC prevents the pharma company from building a
         digital health tool around it.
       duration_min: 20
-      type: Follow up reading Exercise
+      type: Group discussion
       level: beginner
       learning_outcomes:
         - 1
-    - title: Target Audience
+    - title: Wrap-Up & Debrief
       description: >-
-        &#x20;
-
-
-        Researchers, Data Stewards, Postgraduate Students
-
-
-        **Instructor Goal:**&#x20;
-
-
-        Walk participants through data licensing choices without drowning them
-        in legal jargon. Focus on practical research impacts.
-
-
-        ### Section 1: Setting the Hook — Public Accessibility vs. Legal
-        Reusability
-
-
-        **What to say / emphasize to your class:**
-
-
-        > "Before we dive into the licenses themselves, we need to clear up a
-        massive myth in open research. Many researchers think that if they
-        upload a dataset to Zenodo, Figshare, or an institutional repository,
-        it’s automatically 'open' for anyone to use. \*\*That is legally
-        incorrect.\*\*In most legal jurisdictions, if you post a dataset online
-        without an explicit license attached, the default legal status is **'All
-        Rights Reserved.'** That means even if your *intention* was to share it
-        openly, another scientist cannot legally copy, modify, combine, or build
-        upon your dataset without asking your written permission first.A **Data
-        License** is simply a standardized contract or waiver that tells the
-        world exactly what they can and cannot do with your dataset—saving
-        everyone time and legal headaches."
-
-
-        ### Section 2: Creative Commons (CC) Framework
-
-
-        **Instructor Note:**
-
-
-        &#x20;Start with the permission building blocks before showing full
-        licenses. It keeps students from feeling overwhelmed by acronyms.
-
-
-        #### 2.1 Breaking Down the Permission Marks
-
-
-        Explain that CC licenses act like building blocks using two-letter tags:
-
-
-        * **BY (Attribution):** "You can use this, but you must give me credit."
-
-        * **NC (Non-Commercial):** "You can use this, but only for
-        non-commercial purposes."
-
-        * **ND (No-Derivatives):** "You can copy and share this, but you cannot
-        alter or remix it."
-
-        * **SA (Share-Alike):** "You can remix this, but you must share your new
-        version under the exact same license."
-
-
-        > **Class Example to Use:**"If you see **CC BY-ND**, what does that
-        mean? It means a user must credit you (BY), and they can share exact
-        copies, but they *cannot* adapt or modify your dataset (ND)."
-
-
-        #### 2.2 Deep Dive: Recommended Licenses for Data
-
-
-        Emphasize these two primary options for research outputs:
-
-
-        * **CC0 (Public Domain Dedication):**
-          * *Instructor emphasis:* Call this the **gold standard** for raw data and metadata.
-          * *Why?* Explain **attribution stacking**. "If a researcher combines 50 different datasets that all require attribution (CC BY), anyone using that new mega-dataset technically has to cite 50 different sources in a specific legal format. CC0 waives all rights completely, eliminating this legal hurdle for big data projects."
-        * **CC BY 4.0:**
-          * *Instructor emphasis:* Excellent for curated datasets, research papers, and figures where standard academic credit is expected.
-
-        #### 2.3 Warning Your Students About NC and ND
-
-
-        **Instructor Note:**
-
-
-        &#x20;Spend extra time here! Researchers often instinctively choose NC
-        or ND without realizing how destructive they are to open science.
-
-
-        > **Why warn against CC-NC (Non-Commercial)?**"Researchers choose NC
-        because they don't want 'companies profiting off their work.' But in
-        practice, 'non-commercial' is legally fuzzy. It blocks public-private
-        research partnerships, hinders AI/Machine Learning models trained by
-        mixed teams, and stops non-profit startups or commercial spin-offs from
-        translating research into real-world applications."**Why warn against
-        CC-ND (No-Derivatives)?**"ND is a death sentence for data integration
-        pipelines. Cleaning data, changing file formats, translating column
-        headers, or merging two tables technically creates a 'derivative work.'
-        An ND license strictly forbids this, making the data useless for
-        automated data pipelines."
-
-
-        ### Section 3: Open Data Commons (ODC)
-
-
-        **Instructor Transition:**&#x20;
-
-
-        "Now, why do we need Open Data Commons if we already have Creative
-        Commons?"
-
-
-        **What to explain to your class:**
-
-
-        > "Creative Commons was built for traditional copyrighted works like
-        text, images, and music. However, databases have a unique legal
-        structure—especially in places like Europe, which has a specific
-        'Database Right' separate from copyright.**Open Data Commons (ODC)**
-        licenses were written specifically for databases, separating the
-        structure of the database from the data points inside it."
-
-
-        Point your participants to the Open Data Commons documentation and cover
-        their 3 core licenses:
-
-
-        1. **PDDL (Public Domain Dedication and License):** The ODC equivalent
-        of CC0. Complete waiver of rights.
-
-        2. **ODC-By (Attribution License):** Equivalent to CC BY. Reusers can do
-        anything, provided they cite the database.
-
-        3. **ODbL (Open Database License):** An attribution + "Share-Alike"
-        license. Reusers can remix the database, but any new database they
-        create using your data *must* also be released under ODbL.
-
-
-        ### Section 4: National, Governmental, and Institutional Contexts
-
-
-        **Closing advice for the instructor to share:**
-
-
-        > "Wrap up by telling your participants to always check local and funder
-        mandates before picking a license. Many public funding bodies (like
-        Horizon Europe or NIH) or institutional repositories have default
-        licensing requirements.For example, some government agencies require an
-        **Open Government Licence (OGL)**, and many universities now mandate
-        **CC0 for all research metadata**."
-      duration_min: 30
-      type: Lecture
-      level: beginner
-      learning_outcomes:
-        - 2
-    - description: >-
-        ### 4. Wrap-Up & Debrief (5 Minutes)
+        ### &#x20;Wrap-Up & Debrief&#x20;
 
 
         Reconvene the class and have groups share their answers for Scenario 3.
@@ -337,12 +413,18 @@ sources:
     doi: 10.5281/zenodo.3233986
 materials:
   text: ''
-  participants: 'Computer and internet '
-take_home: '##'
-doi: 10.5072/zenodo.666356
+  participants: 'Computer and internet access '
+take_home: >-
+  Don't let your open data stay legally locked—an explicit open license (like
+  CC0 or CC BY 4.0) is what turns shared data into truly reusable data.
+doi: 10.5072/zenodo.627811
 zenodo_concept_doi: 10.5072/zenodo.627810
-zenodo_hash: 713f616e11cc08ce
-tasks: []
+zenodo_hash: c1d9dada81e13179
+tasks:
+  - title: Reading
+  - title: Lecture
+  - title: Scenario Discussion
+  - title: Wrap-up and Debrief
 ---
 Grounded in the open research principles established by ***The Turing Way*** community, this lesson focuses on three fundamental dimensions of data reuse:
 

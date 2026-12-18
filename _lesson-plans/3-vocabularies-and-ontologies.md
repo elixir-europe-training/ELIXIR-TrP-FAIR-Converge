@@ -1,233 +1,336 @@
 ---
 number: 4.3
 title: Data vocabularies and ontologies
-status: in_progress
+status: ready_for_review
 layout: lesson-plan
-permalink: "/plan/vocabularies-and-ontologies/"
+permalink: /plan/vocabularies-and-ontologies/
 redirect_from:
-- "/units/interoperable-data/topics/3-vocabularies-and-ontologies/"
+  - /units/interoperable-data/topics/3-vocabularies-and-ontologies/
 authors:
-- 0000-0003-4942-2725
-- 0000-0003-0771-3516
-- '0009-0002-3089-9558'
-- 0000-0002-3414-4972
-- 0000-0003-0947-941X
-reviewers: 
+  - 0000-0003-4942-2725
+  - 0000-0003-0771-3516
+  - 0009-0002-3089-9558
+  - 0000-0002-3414-4972
+  - 0000-0003-0947-941X
+reviewers:
+  - 0000-0002-7398-0594
 fair_elements:
-- I
-- F
-- A
-- R
+  - I
+  - F
+  - A
+  - R
 audience:
-- Data stewards
-- General researchers or/and researchers are involved in designing semantic data models
-- Software engineers working on e.g. data portals or workflows
+  - Data stewards
+  - >-
+    General researchers or/and researchers are involved in designing semantic
+    data models
+  - Software engineers working on e.g. data portals or workflows
 learning_outcomes:
-- title: Understand what ontologies and vocabularies are, explain the difference between the two and describe their purpose
-- title: Understand how ontologies help to organise metadata and what part they play in making metadata schemas more meaningful
-- title: Understand/analyse the use of ontologies in a repository
-- title: Understand the use of/apply ontology lookup services to find relevant ontologies and vocabularies
-- title: Understand/analyse/evaluate the steps, challenges and solutions involved in creating an ontology or vocabulary
+  - title: >-
+      Understand what ontologies and vocabularies are, explain the difference
+      between the two and describe their purpose
+    levels:
+      - beginner
+  - title: >-
+      Understand how ontologies help to organise metadata and what part they
+      play in making metadata schemas more meaningful
+    levels:
+      - beginner
+  - title: Understand/analyse the use of ontologies in a repository
+    levels:
+      - intermediate
+  - title: >-
+      Understand the use of/apply ontology lookup services to find relevant
+      ontologies and vocabularies
+    levels:
+      - intermediate
+  - title: >-
+      Understand/analyse/evaluate the steps, challenges and solutions involved
+      in creating an ontology or vocabulary
+    levels:
+      - expert
 terms4FAIRskills:
-- subject:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000178
-    label: Data steward
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000202
-    label: data librarian
-  - uri: http://purl.obolibrary.org/obo/TF4S_0000569
-    label: software engineer
-  - uri: http://purl.obolibrary.org/obo/TF4S_0000568
-    label: terminology manager
-  - uri: http://purl.obolibrary.org/obo/TF4S_0000567
-    label: ontologist
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000220)
-    label: researcher
-  predicate:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000558
-    label: wants competency in
-  object:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000294
-    label: choosing the appropriate terminology for your data
-- subject:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000095
-    label: Online documentation
-  predicate:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000554
-    label: confers competency about
-  object:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000294
-    label: choosing the appropriate terminology for your data
-- subject:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000095
-    label: Online documentation
-  predicate:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000555
-    label: confers knowledge about
-  object:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000188
-    label: semantic interoperability
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000335
-    label: controlled vocabulary
-- subject:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000095
-    label: Online documentation
-  predicate:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000560
-    label: supports implementation of
-  object:
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000248
-    label: findability of digital assets
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000014
-    label: interoperability of digital assets
-  - uri: http://purl.obolibrary.org/obo/T4FS_0000170
-    label: reuse of digital assets
+  - subject:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000178'
+        label: Data steward
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000202'
+        label: data librarian
+      - uri: 'http://purl.obolibrary.org/obo/TF4S_0000569'
+        label: software engineer
+      - uri: 'http://purl.obolibrary.org/obo/TF4S_0000568'
+        label: terminology manager
+      - uri: 'http://purl.obolibrary.org/obo/TF4S_0000567'
+        label: ontologist
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000220)'
+        label: researcher
+    predicate:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000558'
+        label: wants competency in
+    object:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000294'
+        label: choosing the appropriate terminology for your data
+  - subject:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000095'
+        label: Online documentation
+    predicate:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000554'
+        label: confers competency about
+    object:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000294'
+        label: choosing the appropriate terminology for your data
+  - subject:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000095'
+        label: Online documentation
+    predicate:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000555'
+        label: confers knowledge about
+    object:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000188'
+        label: semantic interoperability
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000335'
+        label: controlled vocabulary
+  - subject:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000095'
+        label: Online documentation
+    predicate:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000560'
+        label: supports implementation of
+    object:
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000248'
+        label: findability of digital assets
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000014'
+        label: interoperability of digital assets
+      - uri: 'http://purl.obolibrary.org/obo/T4FS_0000170'
+        label: reuse of digital assets
 activities:
   before:
-  - description: "<sup>Have participants read the FAIR Cookbook’s </sup>[<sup>Introducing the FAIR Principles</sup>](https://faircookbook.elixir-europe.org/content/recipes/introduction/brief-FAIR-principles.html)<sup> to get an idea of what the FAIR principles entail.</sup>"
-    duration_min: 20
-    type: Individual exercise
-    level: beginner
-    learning_outcomes:
-    - 1
-  - description: "<sup>There should also be an activity to ensure learners are familiar with metadata, since it is not addressed in this lesson plan.</sup>"
-    duration_min: 20
-    type: Individual exercise
-    level: beginner
-    learning_outcomes:
-    - 1
+    - title: Individual Exercise
+      description: >-
+        <sup>Have participants read the FAIR Cookbook’s </sup>[<sup>Introducing
+        the FAIR
+        Principles</sup>](https://faircookbook.elixir-europe.org/content/recipes/introduction/brief-FAIR-principles.html)<sup>
+        to get an idea of what the FAIR principles entail.</sup>
+
+
+
+
+        <sup>Participants should also have a look at the following: </sup>
+
+
+        * [>800
+        terminologies](https://fairsharing.org/search?fairsharingRegistry=Standard\&recordType=terminology_artefact\&page=1)
+        listed within FAIRsharing.
+
+        * FAIRsharing’s educational factsheet on standards, including
+        terminologies
+
+        *
+        [https://faircookbook.elixir-europe.org/content/recipes/interoperability/introduction-terminologies-ontologies.html](https://faircookbook.elixir-europe.org/content/recipes/interoperability/introduction-terminologies-ontologies.html)
+
+        *
+        [https://faircookbook.elixir-europe.org/content/recipes/interoperability/selecting-ontologies.html](https://faircookbook.elixir-europe.org/content/recipes/interoperability/selecting-ontologies.html)
+
+        *
+        [https://faircookbook.elixir-europe.org/content/recipes/interoperability/ontology-new-term-request-recipe.html](https://faircookbook.elixir-europe.org/content/recipes/interoperability/ontology-new-term-request-recipe.html)
+
+        *
+        [https://faircookbook.elixir-europe.org/content/recipes/interoperability/creating-data-dictionary.html](https://faircookbook.elixir-europe.org/content/recipes/interoperability/creating-data-dictionary.html)
+
+        *
+        [https://rdmkit.elixir-europe.org/metadata\_management#how-do-you-find-appropriate-vocabularies-or-ontologies](https://rdmkit.elixir-europe.org/metadata_management#how-do-you-find-appropriate-vocabularies-or-ontologies)
+      duration_min: 20
+      type: Individual exercise
+      level: beginner
+      learning_outcomes:
+        - 1
+    - title: Reading to familiarize learners with metadata
+      description: >-
+        <sup>There should also be an activity to ensure learners are familiar
+        with metadata, since it is not addressed in this lesson plan.</sup>
+
+
+        <sup>Some reading for the participants could be the following: </sup>
+
+
+        [<sup>https://fairmetroline.org/metroline\_steps/register\_structural\_metadata</sup>](https://fairmetroline.org/metroline_steps/register_structural_metadata)
+      duration_min: 20
+      type: Individual exercise
+      level: beginner
+      learning_outcomes:
+        - 1
   during:
-  - title: Introductory presentation
-    description: |-
-      </sup>
+    - title: Introductory presentation
+      description: >-
+        </sup>
 
-      <sup>Present what ontologies and vocabularies are, how they differ, and why they matter for structuring and enriching metadata. Show how semantic heterogeneity arises and demonstrate how vocabularies and ontologies address it.</sup>
-    duration_min: 15
-    type: Lecture
-    level: beginner
-    learning_outcomes:
-    - 1
-  - title: Demo of ontology search
-    description: |-
-      </sup>
 
-      <sup>Demonstrate how to look up ontology terms using an ontology lookup platform (e.g., OLS, BioPortal), showing preferred labels, URIs, and ontology sources.</sup>
-    duration_min: 15
-    type: Demo
-    level: intermediate
-    learning_outcomes:
-    - 4
-  - title: Look up relevant ontologies
-    description: |-
-      </sup>
+        <sup>Present what ontologies and vocabularies are, how they differ, and
+        why they matter for structuring and enriching metadata. Show how
+        semantic heterogeneity arises and demonstrate how vocabularies and
+        ontologies address it.</sup>
+      duration_min: 15
+      type: Lecture
+      level: beginner
+      learning_outcomes:
+        - 1
+    - title: Demo of ontology search
+      description: >-
+        </sup>
 
-      <sup>In pairs or trios, have participants search for relevant ontology terms for their extracted concepts across multiple ontology platforms and compare the results.</sup>
-    duration_min: 30
-    type: 'Group exercise '
-    level: intermediate
-    learning_outcomes:
-    - 4
-  - title: Build vocabulary
-    description: |-
-      </sup>
 
-      <sup>Using selected concepts, groups identify essential terms in their domain, resolve duplicates, clarify definitions, and group terms into a structured vocabulary.</sup>
-    duration_min: 30
-    type: 'Group exercise '
-    level: intermediate
-    learning_outcomes:
-    - 3
-  - title: Link the vocabulary to existing standards
-    description: |-
-      </sup>
+        <sup>Demonstrate how to look up ontology terms using an ontology lookup
+        platform (e.g., OLS, BioPortal), showing preferred labels, URIs, and
+        ontology sources.</sup>
+      duration_min: 15
+      type: Demo
+      level: intermediate
+      learning_outcomes:
+        - 4
+    - title: Look up relevant ontologies
+      description: >-
+        </sup>
 
-      <sup>Ask participants to link their vocabulary terms to existing ontology concepts using URIs or identifiers where available.</sup>
-    duration_min: 60
-    type: 'Group exercise '
-    level: expert
-    learning_outcomes:
-    - 4
-  - title: Harmonize terminologies
-    description: |-
-      </sup>
 
-      <sup>Provide small datasets with different terminologies and have groups harmonise them by mapping terms to shared ontology identifiers.</sup>
-    duration_min: 30
-    type: 'Group exercise '
-    level: expert
-    learning_outcomes:
-    - 4
+        <sup>In pairs or trios, have participants search for relevant ontology
+        terms for their extracted concepts across multiple ontology platforms
+        and compare the results.</sup>
+      duration_min: 30
+      type: 'Group exercise '
+      level: intermediate
+      learning_outcomes:
+        - 4
+    - title: Build vocabulary
+      description: >-
+        </sup>
+
+
+        <sup>Using selected concepts, groups identify essential terms in their
+        domain, resolve duplicates, clarify definitions, and group terms into a
+        structured vocabulary.</sup>
+      duration_min: 30
+      type: Group exercise
+      level: intermediate
+      learning_outcomes:
+        - 3
+    - title: Link the vocabulary to existing standards
+      description: >-
+        </sup>
+
+
+        <sup>Ask participants to link their vocabulary terms to existing
+        ontology concepts using URIs or identifiers where available.</sup>
+      duration_min: 60
+      type: Group exercise
+      level: expert
+      learning_outcomes:
+        - 4
+    - title: Harmonize terminologies
+      description: >-
+        </sup>
+
+
+        <sup>Provide small datasets with different terminologies and have groups
+        harmonise them by mapping terms to shared ontology identifiers.</sup>
+      duration_min: 30
+      type: 'Group exercise '
+      level: expert
+      learning_outcomes:
+        - 4
   after:
-  - title: Reflection on applying ontologies in practice
-    description: |-
-       </sup>
+    - title: Reflection on applying ontologies in practice
+      description: >-
+        </sup>
 
-      <sup>Invite participants to reflect on how ontology use could influence their own research workflows or metadata practices.</sup>
-    duration_min: 15
-    type: Group discussion
-    level: expert
-    learning_outcomes:
-    - 5
-  - title: Closure and Q\&A
-    description: "</sup>"
-    duration_min: 10
-    type: Discussion
-    level: beginner
-    learning_outcomes:
-    - 5
-  - title: Reflection on ontology challenges
-    description: |-
-      </sup>
 
-      <sup>Facilitate a discussion about challenges in selecting ontology terms, semantic ambiguity, and gaps in existing vocabularies.</sup>
-    duration_min: 15
-    type: Group discussion
-    level: expert
-    learning_outcomes:
-    - 5
+        <sup>Invite participants to reflect on how ontology use could influence
+        their own research workflows or metadata practices.</sup>
+      duration_min: 15
+      type: Group discussion
+      level: expert
+      learning_outcomes:
+        - 5
+    - title: Closure and Q\&A
+      description: </sup>
+      duration_min: 10
+      type: Discussion
+      level: beginner
+      learning_outcomes:
+        - 5
+    - title: Reflection on ontology challenges
+      description: >-
+        </sup>
+
+
+        <sup>Facilitate a discussion about challenges in selecting ontology
+        terms, semantic ambiguity, and gaps in existing vocabularies.</sup>
+      duration_min: 15
+      type: Group discussion
+      level: expert
+      learning_outcomes:
+        - 5
 additionalResources:
-- title: BioPortal
-  url: https://bioportal.bioontology.org/
-- title: Ontology Lookup Service (OLS)
-  url: https://www.ebi.ac.uk/ols4/
-- title: FAIRsharing
-  url: https://fairsharing.org/
-- title: Linked Open Vocabularies
-  url: https://lov.linkeddata.es/dataset/lov/about
-- title: Wikidara
-  url: https://www.wikidata.org/wiki/Wikidata:Main_Page
-- title: OBO Foundry
-  url: https://obofoundry.org/
+  - title: BioPortal
+    url: 'https://bioportal.bioontology.org/'
+  - title: Ontology Lookup Service (OLS)
+    url: 'https://www.ebi.ac.uk/ols4/'
+  - title: FAIRsharing
+    url: 'https://fairsharing.org/'
+  - title: Linked Open Vocabularies
+    url: 'https://lov.linkeddata.es/dataset/lov/about'
+  - title: Wikidara
+    url: 'https://www.wikidata.org/wiki/Wikidata:Main_Page'
+  - title: OBO Foundry
+    url: 'https://obofoundry.org/'
 prerequisites:
-- A basic understanding of the FAIR principles (Findable, Accessible, Interoperable, Reusable).
-- Familiarity with the concept of metadata and how data are described in structured formats (e.g., spreadsheets or database tables).
-- Awareness that different datasets may use different terminologies to describe similar concepts (semantic heterogeneity).
-description: This lesson plan will help to better understand what ontologies and vocabularies are, how they relate to the FAIR principles, and why they are important for research. At the end of this lesson, participants will be able to define and distinguish ontologies and vocabularies, understand how they are used in repositories, explain their role in metadata organisation, use ontology lookup services, and evaluate the process of creating an ontology or vocabulary.
-summary: This lesson plan will help to better understand what ontologies and vocabularies are, how they relate to the FAIR principles, and why they are important for research. At the end of this lesson, participants will be able to define and distinguish ontologies and vocabularies, understand how they are used in repositories, explain their role in metadata organisation, use ontology lookup services, and evaluate the process of creating an ontology or vocabulary.
-doi: 10.5072/zenodo.666358
+  - >-
+    A basic understanding of the FAIR principles (Findable, Accessible,
+    Interoperable, Reusable).
+  - >-
+    Familiarity with the concept of metadata and how data are described in
+    structured formats (e.g., spreadsheets or database tables).
+  - >-
+    Awareness that different datasets may use different terminologies to
+    describe similar concepts (semantic heterogeneity).
+description: >-
+  This lesson plan will help to better understand what ontologies and
+  vocabularies are, how they relate to the FAIR principles, and why they are
+  important for research. At the end of this lesson, participants will be able
+  to define and distinguish ontologies and vocabularies, understand how they are
+  used in repositories, explain their role in metadata organisation, use
+  ontology lookup services, and evaluate the process of creating an ontology or
+  vocabulary.
+summary: >-
+  This lesson plan will help to better understand what ontologies and
+  vocabularies are, how they relate to the FAIR principles, and why they are
+  important for research. At the end of this lesson, participants will be able
+  to define and distinguish ontologies and vocabularies, understand how they are
+  used in repositories, explain their role in metadata organisation, use
+  ontology lookup services, and evaluate the process of creating an ontology or
+  vocabulary.
+doi: 10.5072/zenodo.627845
 zenodo_concept_doi: 10.5072/zenodo.627844
-zenodo_hash: 664786fd37c9bac7
+zenodo_hash: 1872427968fac38e
+delivery_format: in_person
+tasks:
+  - title: Preliminary readings
+  - title: Demos and Practical Exercises
+  - title: Closure section
+  - title: Reflection on Ontologies and Challenges
+materials:
+  participants: 'Computer and Internet Access '
+take_home: >-
+  Ontologies and vocabularies enhance standardisation and foster a shared
+  understanding between people and machines, thereby increasing the semantic
+  interoperability of digital resources. By providing a common framework for
+  organising knowledge, they promote the discovery of relevant scientific
+  information, improve data mining and analysis, and support the development of
+  intelligent systems.
+
+  References
 ---
 ***
 
-### Added value
-
-Ontologies and vocabularies enhance standardisation and foster a shared understanding between people and machines, thereby increasing the semantic interoperability of digital resources. By providing a common framework for organising knowledge, they promote the discovery of relevant scientific information, improve data mining and analysis, and support the development of intelligent systems.
-
-## References
-
-* [>800 terminologies](https://fairsharing.org/search?fairsharingRegistry=Standard\&recordType=terminology_artefact\&page=1) listed within FAIRsharing.
-* FAIRsharing’s educational factsheet on standards, including terminologies
-* [https://faircookbook.elixir-europe.org/content/recipes/interoperability/introduction-terminologies-ontologies.html](https://faircookbook.elixir-europe.org/content/recipes/interoperability/introduction-terminologies-ontologies.html)
-* [https://faircookbook.elixir-europe.org/content/recipes/interoperability/selecting-ontologies.html](https://faircookbook.elixir-europe.org/content/recipes/interoperability/selecting-ontologies.html)
-* [https://faircookbook.elixir-europe.org/content/recipes/interoperability/ontology-new-term-request-recipe.html](https://faircookbook.elixir-europe.org/content/recipes/interoperability/ontology-new-term-request-recipe.html)
-* [https://faircookbook.elixir-europe.org/content/recipes/interoperability/creating-data-dictionary.html](https://faircookbook.elixir-europe.org/content/recipes/interoperability/creating-data-dictionary.html)
-* [https://rdmkit.elixir-europe.org/metadata\_management#how-do-you-find-appropriate-vocabularies-or-ontologies](https://rdmkit.elixir-europe.org/metadata_management#how-do-you-find-appropriate-vocabularies-or-ontologies)
-
-***
-
-## <sup>Content - Details & information for the activities of the lesson plan</sup>
-
-### <sup>Introductory presentation</sup>
+### <sup>**Introductory presentation**</sup>
 
 <sup>Provide a clear overview of what ontologies and vocabularies are, how they differ, and why they matter for structuring and enriching metadata, using examples tailored to the audience’s domain (e.g., biology, social sciences, cultural heritage). Explain how ontologies support consistency, interoperability, and meaningful metadata. The lecture should explain semantic heterogeneity and show examples of how vocabularies and ontologies solve it.</sup>
 
@@ -249,15 +352,8 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>**3. From vocabulary to ontology - increasing structure increases machine interpretability of data**</sup>
 
-* <sup>Figure 1 – From Vocabulary to Ontology</sup>
-  <sup>Diagram illustrating Flat list → Hierarchical taxonomy → Ontology with relationships</sup>
-  <sup>**Key Concepts:**</sup>
-  <sup>A controlled vocabulary is a predetermined list of terms used consistently to describe data elements.</sup>
-  <sup>A taxonomy organises terms hierarchically (e.g., broader and narrower concepts), supporting classification and navigation.</sup>
-  <sup>An ontology formally describes concepts and their interrelationships. Ontologies facilitate machine-readable representations of knowledge and support automated reasoning, semantic querying, and data integration.</sup>
-  <sup>Together, these tools tackle semantic heterogeneity, the issue where different systems or communities use different terms to describe similar concepts.</sup>
-* <sup>Figure 2 – Semantic Interoperability Challenge</sup>
-  <sup>Illustration showing:  Dataset A (uses free text),  Dataset B (uses standard codes),  Mapping layer using ontology</sup>
+* <sup>Figure 1 – From Vocabulary to Ontology</sup> <sup>Diagram illustrating Flat list → Hierarchical taxonomy → Ontology with relationships</sup> <sup>**Key Concepts:**</sup> <sup>A controlled vocabulary is a predetermined list of terms used consistently to describe data elements.</sup> <sup>A taxonomy organises terms hierarchically (e.g., broader and narrower concepts), supporting classification and navigation.</sup> <sup>An ontology formally describes concepts and their interrelationships. Ontologies facilitate machine-readable representations of knowledge and support automated reasoning, semantic querying, and data integration.</sup> <sup>Together, these tools tackle semantic heterogeneity, the issue where different systems or communities use different terms to describe similar concepts.</sup>
+* <sup>Figure 2 – Semantic Interoperability Challenge</sup> <sup>Illustration showing:  Dataset A (uses free text),  Dataset B (uses standard codes),  Mapping layer using ontology</sup>
 * <sup>Additional resources: </sup>[<sup>Ontology pipeline</sup>](https://www.linkedin.com/posts/alindnbrg_semanticweb-knowledgemanagement-ontology-activity-7379245164260917248-Uzfu)
 
 <sup>**4. How to find and explore vocabularies/ontologies - prepare the learners for the practical activities**</sup>
@@ -317,18 +413,7 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>Below is a simplified example of a result returned for the query “diabetes”:</sup>
 
-<sup>{</sup>
-<sup>  "collection": \[</sup>
-&#x9;<sup>{</sup>
-<sup>  </sup>	<sup>"prefLabel": "Diabetes mellitus",</sup>
-<sup>  </sup>	<sup>"@id": "http://purl.bioontology.org/ontology/SNOMEDCT/73211009",</sup>
-<sup>  </sup>	<sup>"definition": \[</sup>
-<sup>    </sup>	<sup>"A metabolic disease characterised by hyperglycaemia resulting from defects in insulin secretion, insulin action, or both."</sup>
-<sup>  </sup>	<sup>],</sup>
-<sup>  </sup>	<sup>"ontology": "SNOMEDCT"</sup>
-&#x9;<sup>}</sup>
-<sup>  ]</sup>
-<sup>}</sup>
+<sup>{</sup> <sup>  “collection”: \[</sup> <sup>{</sup> <sup>  “prefLabel”: “Diabetes mellitus”,</sup> <sup>  “@id”: “http://purl.bioontology.org/ontology/SNOMEDCT/73211009”,</sup> <sup>  “definition”: \[</sup> <sup>    “A metabolic disease characterised by hyperglycaemia resulting from defects in insulin secretion, insulin action, or both.”</sup> <sup>  ],</sup> <sup>  “ontology”: “SNOMEDCT”</sup> <sup>}</sup> <sup>  ]</sup> <sup>}</sup>
 
 #### <sup>Interpreting the Response</sup>
 
@@ -347,7 +432,7 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 [<sup>http://purl.bioontology.org/ontology/SNOMEDCT/73211009</sup>](http://purl.bioontology.org/ontology/SNOMEDCT/73211009)
 
-<sup>This ensures that the concept's meaning remains consistent, unambiguous, and machine-interpretable across systems.</sup>
+<sup>This ensures that the concept’s meaning remains consistent, unambiguous, and machine-interpretable across systems.</sup>
 
 <sup>**Figure X – BioPortal API Workflow**</sup>
 
@@ -359,7 +444,7 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>**Example:**</sup>
 
-<sup>curl -X GET "http://data.bioontology.org/search?q\=diabetes"  -H "Authorization: apikey YOUR\_API\_KEY"</sup>
+<sup>curl -X GET “http://data.bioontology.org/search?q\=diabetes”  -H “Authorization: apikey YOUR\_API\_KEY”</sup>
 
 <sup>Participants observe the returned JSON response and identify key elements such as:</sup>
 
@@ -395,8 +480,7 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>**Participants record results in a table:**</sup>
 
-| Term | Preferred Label | Ontology | URI |
-| ---- | --------------- | -------- | --- |
+\| Term | Preferred Label | Ontology | URI | | —- | ————— | ——– | — |
 
 <sup>**Practical exercise – dataset annotation (20 min)**</sup>
 
@@ -418,8 +502,7 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>**Result:**</sup>
 
-| ID | Diagnosis | Ontology\_URI |
-| -- | --------- | ------------- |
+\| ID | Diagnosis | Ontology\_URI | | – | ——— | ————- |
 
 <sup>**Discussion questions:**</sup>
 
@@ -465,14 +548,14 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>**Example query:**</sup>
 
-<sup>curl -X GET "http://data.bioontology.org/search?q\=diabetes" -H "Authorization: apikey YOUR\_API\_KEY"</sup>
+<sup>curl -X GET “http://data.bioontology.org/search?q\=diabetes” -H “Authorization: apikey YOUR\_API\_KEY”</sup>
 
 <sup>**Participants explore:**</sup>
 
 * <sup>different search terms</sup>
 * <sup>restricting results to specific ontologies</sup>
 
-<sup>Example: </sup>[<sup>http://data.bioontology.org/search?q\=diabetes\&ontologies\=SNOMEDCT</sup>](http://data.bioontology.org/search?q=diabetes\&ontologies=SNOMEDCT)
+<sup>Example: </sup>[<sup>http://data.bioontology.org/search?q\=diabetes\\\&ontologies\=SNOMEDCT</sup>](http://data.bioontology.org/search?q=diabetes\\\&ontologies=SNOMEDCT)
 
 <sup>Participants analyse differences between ontologies and discuss concept ambiguity.</sup>
 
@@ -488,22 +571,15 @@ Ontologies and vocabularies enhance standardisation and foster a shared understa
 
 <sup>`url = "http://data.bioontology.org/search"`</sup>
 
-<sup>`params = {`</sup>
-<sup>`   "q": "diabetes",`</sup>
-<sup>`   "ontologies": "SNOMEDCT"`</sup>
-<sup>`}`</sup>
+<sup>`params = {`</sup> <sup>`  "q": "diabetes",`</sup> <sup>`  "ontologies": "SNOMEDCT"`</sup> <sup>`}`</sup>
 
-<sup>`headers = {`</sup>
-<sup>`   "Authorization": f"apikey {API_KEY}"`</sup>
-<sup>`}`</sup>
+<sup>`headers = {`</sup> <sup>`  "Authorization": f"apikey {API_KEY}"`</sup> <sup>`}`</sup>
 
 <sup>`response = requests.get(url, params=params, headers=headers)`</sup>
 
 <sup>`data = response.json()`</sup>
 
-<sup>`for result in data["collection"]:`</sup>
-<sup>`   print("Label:", result["prefLabel"])`</sup>
-<sup>`   print("URI:", result["@id"])`</sup>
+<sup>`for result in data["collection"]:`</sup> <sup>`  print("Label:", result["prefLabel"])`</sup> <sup>`  print("URI:", result["@id"])`</sup>
 
 <sup>Participants modify the script to query different concepts. </sup>
 
