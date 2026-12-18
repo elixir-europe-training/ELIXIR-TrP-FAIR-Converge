@@ -1,7 +1,7 @@
 ---
 number: 1.7
 title: 'Copyright and Licensing '
-status: in_progress
+status: ready_for_review
 layout: lesson-plan
 permalink: /plan/policies-and-consent/
 redirect_from:
@@ -423,6 +423,7 @@ tasks:
   - title: Lecture
   - title: Scenario Discussion
   - title: Wrap-up and Debrief
+delivery_format: in_person
 ---
 Grounded in the open research principles established by ***The Turing Way*** community, this lesson focuses on three fundamental dimensions of data reuse:
 
