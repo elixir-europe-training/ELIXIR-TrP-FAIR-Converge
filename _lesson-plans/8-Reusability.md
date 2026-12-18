@@ -3,7 +3,7 @@ number: '6.1'
 title: >-
   Data Reusability and Interoperability in the Health-AI Data Alliance Limburg
   (HAIDAL): An IBD Use Case Study
-status: draft
+status: ready_for_review
 layout: lesson-plan
 permalink: /plan/defining-research-software/
 redirect_from:
@@ -409,5 +409,9 @@ sources:
     url: 'https://www.snomed.org/'
   - url: 'https://loinc.org/'
     title: LOINC
+take_home: >-
+  True clinical interoperability isn't just moving data between systems—it's
+  preserving its meaning, provenance, and context through documented, validated
+  mappings.
 ---
 
