@@ -339,9 +339,9 @@ materials:
   text: ''
   participants: 'Computer and internet '
 take_home: '##'
-doi: 10.5072/zenodo.656135
+doi: 10.5072/zenodo.666356
 zenodo_concept_doi: 10.5072/zenodo.627810
-zenodo_hash: 66b57afce2c791d4
+zenodo_hash: 713f616e11cc08ce
 tasks: []
 ---
 Grounded in the open research principles established by ***The Turing Way*** community, this lesson focuses on three fundamental dimensions of data reuse:
