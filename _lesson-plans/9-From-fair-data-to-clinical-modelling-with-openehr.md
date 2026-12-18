@@ -222,7 +222,7 @@ take_home: >
 | LOINC      | Laboratory terminology                                         | ''Systolic blood pressure''  has a LOINC code                          | What test/measurement concept does this mean? |
 | ATC codes  | Medication terminology                                         | " Paracetamol " has an ATC code                                        | What medication concept does this mean?       |
 
-1. ### **Table for the exercise:**&#x20;
+1. ### **Table for the exercise**:
 
 | Field                   | Type       |
 | ----------------------- | ---------- |
@@ -234,7 +234,5 @@ take_home: >
 ##
 
 **Note for the teacher:**&#x20;
-
-
 
 Optional. Build a second template for a different clinic, for example, weight and blood glucose for a diabetes check-up, and write three sentences on what was kept and why. Present it as a stretch task, not a requirement.&#x20;
